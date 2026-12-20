@@ -1,0 +1,152 @@
+Holdout: N, source correct, base follows target, raw swap, gain 1.5, base follows original, pairs both correct
+extra all 144 21 3 5 10 136 0 / 72
+extra -2 72 0 3 5 10 68 0 / 36
+extra 2 72 21 0 0 0 68 0 / 36
+when both originals correct: 0 / 20
+same all 72 60 68 67 67 68 31 / 36
+same -1 24 16 21 20 20 21 8 / 12
+same 0 24 24 24 24 24 24 12 / 12
+same 1 24 20 23 23 23 23 11 / 12
+when both originals correct: 57 / 58
+switch all 144 120 1 90 126 136 55 / 72
+switch -1 48 32 1 19 38 47 14 / 24
+switch 0 48 48 0 47 48 44 24 / 24
+switch 1 48 40 0 24 40 45 17 / 24
+when both originals correct: 102 / 113
+scan N hit kept mean logit margin
+base 36 0 36 -2.16
+prefix_kv 36 33 2 2.052
+prefix_k 36 0 36 -2.219
+prefix_v 36 36 0 2.323
+replace2 36 0 36 -2.163
+add2 36 0 36 -2.163
+replace4 36 0 36 -2.097
+add4 36 0 36 -2.139
+replace6 36 0 36 -2.122
+add6 36 0 36 -2.163
+replace8 36 0 36 -2.146
+add8 36 0 36 -2.069
+replace10 36 0 36 -2.219
+add10 36 0 36 -2.104
+replace12 36 0 36 -2.028
+add12 36 0 36 -2.069
+replace14 36 0 36 -2.003
+add14 36 0 36 -2.069
+replace16 36 0 36 -1.851
+add16 36 0 36 -1.976
+replace18 36 6 29 -0.986
+add18 36 3 33 -1.497
+replace20 36 25 6 0.806
+add20 36 7 28 -0.573
+replace22 36 5 18 -0.597
+add22 36 3 29 -1.295
+replace24 36 0 26 -2.035
+add24 36 0 30 -2.052
+replace26 36 0 26 -2.556
+add26 36 0 30 -2.319
+locate N hit kept mean logit margin
+base 36 0 36 -2.16
+all 36 36 0 2.208
+site0 36 0 36 -2.194
+site1 36 0 36 -2.156
+site2 36 0 36 -2.146
+site3 36 0 35 -2.101
+site4 36 0 36 -2.128
+site5 36 0 36 -2.323
+site6 36 31 4 1.295
+site7 36 0 36 -2.122
+layers0 36 0 36 -2.146
+layers4 36 0 36 -2.191
+layers8 36 1 33 -1.642
+layers12 36 0 36 -1.986
+layers16 36 22 13 0.528
+layers20 36 0 36 -1.875
+layers24 36 0 36 -2.267
+single12 36 0 36 -2.201
+single13 36 0 35 -2.122
+single14 36 0 34 -1.986
+single15 36 0 36 -1.997
+single16 36 0 36 -1.833
+single17 36 0 36 -1.569
+single18 36 6 30 -0.878
+single19 36 0 36 -1.892
+single20 36 0 36 -2.059
+single21 36 0 36 -2.094
+validation N hit kept mean logit margin
+base 144 1 142 -2.41
+prefix_v 144 118 11 1.843
+prefix_k 144 2 140 -2.433
+prefix_kv 144 121 10 1.562
+fixed_output_v 144 133 4 2.189
+vector 144 68 52 0.172
+fixed_output_vector 144 73 46 0.189
+vector_add 144 21 116 -1.083
+vector_random 144 2 136 -2.38
+vector_wrong_site 144 9 127 -1.576
+blank 24 8 8 0.0
+blank_add 24 16 2 1.141
+compress N hit kept mean logit margin
+base 144 2 134 -2.484
+all_v 144 114 9 2.155
+no_answers 144 11 125 -1.981
+answers 144 104 16 1.456
+window 144 73 55 0.48
+omit_window 144 15 114 -1.446
+from1 144 102 18 1.216
+to1 144 16 116 -1.735
+from2 144 107 11 1.765
+to2 144 37 95 -0.799
+from3 144 97 21 1.188
+to3 144 26 105 -1.197
+mean 144 104 16 1.425
+blind 144 55 81 -0.672
+blind2 144 83 45 0.913
+wrong 144 0 105 -3.038
+blind2_random 144 3 135 -2.701
+blind2_window 144 63 69 0.243
+blind N hit kept mean logit margin
+base 144 2 134 -2.484
+blind 144 78 53 0.516
+blind_1.5 144 109 17 1.982
+window 144 53 83 -0.22
+omit_window 144 12 121 -1.674
+permuted 144 3 133 -2.588
+raw 144 100 10 1.753
+orthogonal 144 9 102 -1.536
+after1 144 79 50 0.312
+after2 144 80 52 0.661
+after3 144 77 52 0.549
+execution N hit kept mean logit margin
+base 144 2 134 -2.484
+blind 144 109 17 1.982
+attn_mid_end 144 47 92 -0.714
+attn_mid_others 144 90 41 1.03
+attn_mid_all 144 16 114 -1.449
+attn_18 144 85 45 0.775
+mlp_mid_end 144 97 18 1.42
+attn_late_end 144 66 70 0.004
+mlp_late_end 144 66 48 0.31
+mlp_late_others 144 102 24 1.411
+attn_all 144 2 134 -2.484
+formation: module, zero-based range, location, projection retained
+attn 0 8 answer 0.14595815539360046
+attn 0 8 arrow 0.9931489825248718
+attn 8 16 answer 0.8635547757148743
+attn 8 16 arrow 0.9910765886306763
+attn 16 20 answer 0.9793239831924438
+attn 16 20 arrow 0.9977599382400513
+attn 20 28 answer 0.9919342994689941
+attn 20 28 arrow 0.9999731779098511
+attn 0 28 answer 0.0
+attn 0 28 arrow 0.9804484248161316
+mlp 0 8 answer 0.353054404258728
+mlp 0 8 arrow 0.992402195930481
+mlp 8 16 answer 0.5846698880195618
+mlp 8 16 arrow 0.9962652921676636
+mlp 16 20 answer 0.9057245850563049
+mlp 16 20 arrow 0.9990035891532898
+mlp 20 28 answer 0.9868438839912415
+mlp 20 28 arrow 1.0000696182250977
+mlp 0 28 answer 0.08845536410808563
+mlp 0 28 arrow 0.9872600436210632
+cycle majority larger dot product: 21 / 24

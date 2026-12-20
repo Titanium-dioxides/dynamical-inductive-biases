@@ -1,0 +1,80 @@
+\secx{Results from six completed seeds}
+\subx{Continuity shifts the mixture toward slower traces}
+We report all five branches for each of the first six completed seeds, 95101--95106. Training is ongoing for the remaining six. Each run comprises 393,216 updates, or 75,497,472 sentences per branch. We average slow weights across layers within a seed before averaging across seeds. Intervals below are descriptive paired 95\% Student $t$ intervals over the six seed differences. Individual questions are not independent replications.
+\begin{center}
+\includegraphics[width=.97\linewidth]{weights.pdf}
+\end{center}
+\figcap{1}{Slow-trace mixture weight during training. Each line averages six adaptive models. Labels give the within-story reset probability. The omitted fixed control stays at one third.}
+
+With continuous history, the average weight on the slow trace exceeds the always-reset weight in all six seeds. The mean difference is 74.60 percentage points (95\% interval 65.87 to 83.32). All six seeds exhibit a strictly decreasing ordering across the four reset rates at update 196,608. Only three retain that exact ordering at the endpoint.
+
+\tabcap{1}{Held-out natural continuation and order reversal at update 393,216. Retain and clear are first-location accuracies (\%). The final two columns report ownership advantage in percentage points after 32 or 64 intervening sentences.}
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Training condition & Slow weight & Retain & Clear & $D_{32}$ & $D_{64}$\\\midrule
+Adaptive, 0\%   & 83.16\% & 23.52 & 7.29 & 0.029 & 0.007 \\
+Adaptive, 5\%   & 71.30\% & 19.88 & 6.60 & 0.116 & 0.007 \\
+Adaptive, 20\%  & 61.11\% & 11.98 & 6.60 & 0.029 & 0.007 \\
+Adaptive, 100\% &  8.57\% &  8.68 & 6.16 & 0.000 & 0.000 \\
+Fixed, 5\%      & 33.33\% & 15.97 & 7.38 & 0.007 & 0.000 \\\bottomrule
+\end{tabular*}
+\end{center}
+In seed 95105 the 0\% and 5\% branches put almost identical weight on the slow trace (82.77\% and 83.92\%), yet achieve 9.38\% and 46.35\% next-location accuracy. A layer-averaged time scale alone is a poor description of what the network does with its state.
+\clearpage
+
+\subx{Historical information helps prediction unevenly}
+Retaining traces improves first-location accuracy in all six adaptive 5\% runs. Gains range from 2.60 to 40.10 percentage points. The mean gain is 13.28 points, with a wide interval of $[-1.74,28.30]$. At the same reset probability, the difference in gains between the adaptive and fixed mixtures is 4.69 points $[-10.99,20.36]$. We cannot conclude that learning the mixture improves performance over equal weights.
+
+What could a simple strategy achieve? On the same 1,152 natural continuations, a rule that copies the most recent city achieves 17.36\%. Restricting the search to the same person gives 30.12\%, to the same relation 42.88\%, and to both 78.82\%. These rules can read the history. They calibrate task difficulty and are not matched-state competitors. The last rule is imperfect because a new sentence can change a fact.
+
+\subx{Most paired histories produce the same answer}
+Each seed contributes 192 pairs of histories per relation and two people per pair. Each person yields one paired query with a different correct answer in each history. We count a dual success only when the top prediction is correct in both. The six seeds supply $6\times192\times3\times2=6{,}912$ paired queries per condition.
+
+\tabcap{2}{Adaptive 5\% branch at the original endpoint. Changed and dual are counts out of 6,912. The last row changes the history intervention while keeping the delay at 32 sentences.}
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+History test & Delay & Changed & $C$ (\%) & Dual & $D$ (pp)\\\midrule
+Order reversal & 0   & 1,272 & 18.403 & 129 & 3.436\\
+Order reversal & 16  & 82 & 1.186 & 3 & 0.137\\
+Order reversal & 32  & 37 & 0.535 & 3 & 0.116\\
+Order reversal & 64  & 5 & 0.072 & 0 & 0.007\\
+Order reversal & 128 & 0 & 0.000 & 0 & 0.000\\\midrule
+Name swap & 32 & 666 & 9.635 & 13 & 1.107\\\bottomrule
+\end{tabular*}
+\end{center}
+
+At 32 sentences, changing the order leaves the top answer unchanged in 6,875 cases. Even perfect directionality on the remaining cases could yield at most 0.535 points of ownership advantage. The observed bottleneck is already visible in the frequency of changed decisions. Unchanged decisions do not imply identical hidden states or probabilities.
+
+Immediate retrieval is also weak. Only 129 paired queries succeed even before distractors arrive. A copy of the last city could be correct under both histories for the last-mentioned person. Requiring both people to be correct under both histories leaves only 3 of 3,456 scenarios at zero delay. Thus poor initial binding and later loss of sensitivity both warrant investigation.
+\clearpage
+
+\subx{One extended run separates prediction from updating}
+We selected seed 95101 after observing its high next-location accuracy in the continuous branch. We resumed all five branches with the original optimizer state and stream position. Replaying the original endpoint reproduced every saved paired prediction and mixture weight. This continuation is an exploratory case study. It contributes no additional independent seed.
+\begin{center}
+\includegraphics[width=.97\linewidth]{trajectory.pdf}
+\end{center}
+\figcap{2}{Frozen evaluations of seed 95101. The two retained-state curves use different training reset rates. The cleared curve intervenes on the 0\% model. The dashed boundary marks the original endpoint.}
+
+\tabcap{3}{The continuous branch of seed 95101. $D$ is in percentage points. Name swap and reversal both have 32 distractors. The last column counts scenarios in which both people are correct in both histories without intervening sentences.}
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrr@{}}
+\toprule
+Step & Retain & Clear & Name swap $D$ & Reversal $D$ & All four / 576\\\midrule
+393,216 & 50.00\% & 10.42\% & 3.52 & 0.09 & 1\\
+458,752 & 54.17\% & 5.21\% & 6.64 & 0.26 & 27\\
+524,288 & 60.94\% & 5.21\% & 8.68 & 0.48 & 28\\
+589,824 & 60.42\% & 5.73\% & 8.98 & 0.09 & 45\\\bottomrule
+\end{tabular*}
+\end{center}
+
+Immediate four-answer recovery improves in the continuous branch. Yet at each of these checkpoints, zero of 1,152 person-level pairs succeed after 32 sentences in the reversal test. Success under one intervention does not guarantee success under another.
+
+The adaptive 5\% branch reaches 46.88\% at step 524,288 and falls to 5.73\% at 589,824. The mean slow weight changes only from 91.58\% to 90.92\%. First-location negative log likelihood rises from 1.89 to 2.94. This observed reversal rules out a simple monotonic account of this trajectory. Its cause and duration remain unresolved.
+
+The coincident endpoints in Figure 2 represent different comparisons. Both the cleared 0\% branch and the retained 5\% branch get 11 of 192 locations right. Clearing the 5\% branch itself gives 9 of 192. Its small remaining advantage is two correct predictions in aggregate.
+\clearpage

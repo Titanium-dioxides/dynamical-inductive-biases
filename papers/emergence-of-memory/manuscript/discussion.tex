@@ -1,0 +1,43 @@
+\secx{Discussion}
+\subx{What emerged, and what was supplied?}
+The architecture supplies persistence, the nested reset masks define opportunities to use it, and the corpus makes some associations recur. Training changes the balance among time scales and sometimes yields substantial dependence on recent experience. This is a limited form of acquired memory. A network that exploits recurring facts still faces a different problem when two adjacent statements reverse an assignment.
+
+The distinction is practical. A slow trace can favor evidence that remains predictive over many sentences. When a person moves, the same tendency may favor an obsolete address. In the order test the answer depends on recency within a fixed set of facts. Equation (5) gives a reason to investigate whether subsequent layers recode the latest assignment. It does not establish that first-layer cancellation causes the behavioral failure. Other explanations include poor initial encoding, overlap among later writes and a readout that ignores accessible information.
+
+\subx{Two routes to a useful bias}
+Mental abacus illustrates how a representation can change the operations a learner has to discover. A learner can add seven to eight by carrying one ten and subtracting three units. Skilled users can organize a mental abacus into visual columns \cite{abacus}. In a randomized classroom study, gains in arithmetic did not extend to a broad improvement in basic cognitive capacities \cite{trial}. An efficient representation can be useful for a particular operation without conferring a general advantage.
+
+One route is to study mature models, identify a recurrent computation, intervene on it, then transplant the rule into a newly initialized network. Work on induction heads offers an example of a candidate mechanism \cite{induction}. Another route starts from a desired capability and supplies operations that might make it easier to acquire, as in differentiable planning \cite{vin}. We took the latter route for temporal locality. To establish efficiency, either approach must reduce the data or computation needed to reach a shared criterion while accounting for state and inference costs.
+
+\subx{A test of reciprocal organization}
+Consider stories about people, keys and warehouses. Knowing who holds a key and which door it opens permits an unspoken intermediate inference. To test whether memory supports that inference, exchange one necessary fact across histories and measure redirection to the new answer. To test the reverse direction, vary which relation chain future predictions depend on while balancing the marginal facts. Before asking a question, measure which chain is recoverable from the state. If the demand for an inference changes what survives, and exchanging that information changes the inference, both directions have behavioral support. The present single-step task cannot establish either result for multi-step reasoning.
+
+\lead{Conclusion.}The most reproducible effect so far is a shift in how layers weight the recent past. The most informative failure is the near invariance of answers to changes in event order after interference. A useful next step is to discover how an update can selectively replace one association while leaving its neighbors intact.
+\clearpage
+
+\pdfbookmark[1]{Experimental record and limitations}{record}
+\section*{\sffamily\color{ink}Experimental record and limitations}
+\lead{Optimization.}The backbone has six layers, eight heads, model width 256, feed-forward width 768, and 3,953,664 parameters. We use AdamW with $(\beta_1,\beta_2)=(0.9,0.97)$, weight decay 0.01, linear warm-up over 2,048 updates, then a constant learning rate of 0.0007. Per-branch backbone gradient norms are clipped at one. Each trace statistic uses four input positions (start, name, verb, city). The model predicts a period after the city. Attention is causal and sentence-local. The stability statistic uses an eight-column fixed random sign projection of centered off-diagonal activation cross-products. Scores and activity statistics have different update schedules.
+
+\lead{Analysis status.}The original protocol designates adaptive 5\% as the focal branch. Stability requires $D\ge 2$ points, a positive lower 95\% interval bound and at least nine positive seeds for each of three conditions (32 and 64 sentence reversals, 32 sentence name swap) at both 327,680 and 393,216 updates. The final comparison uses $Y=(D_{32}+D_{64})/2$ for reversals, with paired sign flips and Holm correction over four contrasts. A superiority claim also requires a two-point gain and a positive interval lower bound. We defer these decisions until twelve runs are complete. Changes in predictions, dual recovery and order bounds are additional diagnostics.
+
+\tabcap{4}{Adaptive 5\% by seed. The two accuracies use the same 192 continuation stories within each row. The last column is the fixed control's retained accuracy.}
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrr@{}}
+\toprule
+Seed & Retain (\%) & Clear (\%) & $D_{32}$ & $D_{64}$ & Fixed (\%)\\\midrule
+95101 &25.52&6.77&0.000&0.000&8.33\\
+95102 &12.50&8.33&0.174&0.000&7.81\\
+95103 &11.46&4.17&0.087&0.000&35.94\\
+95104 &14.06&7.29&0.000&$-0.043$&8.33\\
+95105 &46.35&6.25&0.391&0.087&23.44\\
+95106 &9.38&6.77&0.043&0.000&11.98\\\bottomrule
+\end{tabular*}
+\end{center}
+\lead{Scope.}We reuse frozen evaluation items across checkpoints. Seed differences include variation in held-out stories. There is one model size, one language generator, and no state-matched gated recurrent baseline. The fixed control tests uniform mixing only. No arm isolates the co-activation term. Neither parameter efficiency nor a causal role for adaptation in learning to bind has been established. A solvable positive control, a single-write test and separate manipulations of delay and competing writes are priorities before generalizing these findings.
+
+\lead{Provenance.}The study follows an earlier technical report \cite{prior}. All numerical results here come from the ordered-stream experiment and its explicitly identified continuation. The companion source includes the tabulated observations, chart code and endpoint checks. This draft reports a fixed interim snapshot for author review.
+
+\lead{Integrity checks.}For the continuation, we regenerated the text and mask streams for the windows ending at steps 524,288, 587,776 and 589,824 and matched their saved hashes. Both endpoint parameter snapshots were finite. These checks rule out a mismatched stream at those windows but cannot diagnose the performance drop. We retained the original schedule and all observed checkpoints.
+\clearpage

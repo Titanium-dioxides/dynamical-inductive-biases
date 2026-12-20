@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 492" width="920" height="492">
+<rect width="100%" height="100%" fill="#f8fafb"/>
+<g font-family="Microsoft YaHei, sans-serif" fill="#203345">
+<text x="38" y="40" font-size="22" text-anchor="start" fill="#203345">相对各自 AdamW 基线的泛化交叉熵变化</text>
+<text x="38" y="68" font-size="14" text-anchor="start" fill="#203345">负值表示改善   /   每组 8 个配对种子   /   阴影为逐点 95% 配对 t 区间</text>
+<path d="M92 104.99999999999997 H860" stroke="#dae3e8"/>
+<text x="80" y="109.99999999999997" font-size="13" text-anchor="end" fill="#203345">0.07</text>
+<path d="M92 159.0 H860" stroke="#dae3e8"/>
+<text x="80" y="164.0" font-size="13" text-anchor="end" fill="#203345">0.05</text>
+<path d="M92 213.0 H860" stroke="#dae3e8"/>
+<text x="80" y="218.0" font-size="13" text-anchor="end" fill="#203345">0.03</text>
+<path d="M92 267.0 H860" stroke="#dae3e8"/>
+<text x="80" y="272.0" font-size="13" text-anchor="end" fill="#203345">0.01</text>
+<path d="M92 294 H860" stroke="#506778"/>
+<text x="80" y="299" font-size="13" text-anchor="end" fill="#203345">0.00</text>
+<path d="M92 321.0 H860" stroke="#dae3e8"/>
+<text x="80" y="326.0" font-size="13" text-anchor="end" fill="#203345">-0.01</text>
+<path d="M92 375.0 H860" stroke="#dae3e8"/>
+<text x="80" y="380.0" font-size="13" text-anchor="end" fill="#203345">-0.03</text>
+<path d="M92 429.0 H860" stroke="#dae3e8"/>
+<text x="80" y="434.0" font-size="13" text-anchor="end" fill="#203345">-0.05</text>
+<text x="92" y="457" font-size="13" text-anchor="middle" fill="#203345">0</text>
+<text x="220" y="457" font-size="13" text-anchor="middle" fill="#203345">512</text>
+<text x="348" y="457" font-size="13" text-anchor="middle" fill="#203345">1024</text>
+<text x="476" y="457" font-size="13" text-anchor="middle" fill="#203345">1536</text>
+<text x="604" y="457" font-size="13" text-anchor="middle" fill="#203345">2048</text>
+<text x="732" y="457" font-size="13" text-anchor="middle" fill="#203345">2560</text>
+<text x="860" y="457" font-size="13" text-anchor="middle" fill="#203345">3072</text>
+<text x="476" y="482" font-size="14" text-anchor="middle" fill="#203345">已用训练样本数</text>
+<polygon points="92,294.00 156,257.75 220,219.61 284,229.82 348,247.97 412,256.70 476,270.86 540,287.71 604,242.62 668,257.15 732,220.07 796,243.07 860,257.66 860,162.34 796,160.66 732,159.00 668,157.38 604,182.56 540,214.01 476,207.75 412,206.82 348,225.72 284,201.85 220,199.16 156,245.71 92,294.00" fill="#b84c26" opacity=".13"/>
+<polyline points="92,294.00 156,251.73 220,209.39 284,215.83 348,236.85 412,231.76 476,239.30 540,250.86 604,212.59 668,207.26 732,189.53 796,201.87 860,210.00" fill="none" stroke="#b84c26" stroke-width="3"/>
+<circle cx="92" cy="294.0" r="3" fill="#b84c26"/>
+<circle cx="156" cy="251.73155093193054" r="3" fill="#b84c26"/>
+<circle cx="220" cy="209.38593471050262" r="3" fill="#b84c26"/>
+<circle cx="284" cy="215.83466255664825" r="3" fill="#b84c26"/>
+<circle cx="348" cy="236.8473025560379" r="3" fill="#b84c26"/>
+<circle cx="412" cy="231.7589374780655" r="3" fill="#b84c26"/>
+<circle cx="476" cy="239.3047826886177" r="3" fill="#b84c26"/>
+<circle cx="540" cy="250.86026215553284" r="3" fill="#b84c26"/>
+<circle cx="604" cy="212.587164580822" r="3" fill="#b84c26"/>
+<circle cx="668" cy="207.26216831803322" r="3" fill="#b84c26"/>
+<circle cx="732" cy="189.53420171141624" r="3" fill="#b84c26"/>
+<circle cx="796" cy="201.8650139272213" r="3" fill="#b84c26"/>
+<circle cx="860" cy="210.0025879740715" r="3" fill="#b84c26"/>
+<text x="410" y="40" font-size="15" text-anchor="start" fill="#b84c26">主实验 · 增强共同方向</text>
+<polygon points="92,294.00 156,209.51 220,290.13 284,311.47 348,324.16 412,361.08 476,363.77 540,354.94 604,359.20 668,398.23 732,400.75 796,400.81 860,374.12 860,327.12 796,307.78 732,308.80 668,329.87 604,314.98 540,303.34 476,305.00 412,309.38 348,313.47 284,288.37 220,263.03 156,146.59 92,294.00" fill="#007d75" opacity=".13"/>
+<polyline points="92,294.00 156,178.05 220,276.58 284,299.92 348,318.81 412,335.23 476,334.39 540,329.14 604,337.09 668,364.05 732,354.77 796,354.29 860,350.62" fill="none" stroke="#007d75" stroke-width="3"/>
+<circle cx="92" cy="294.0" r="3" fill="#007d75"/>
+<circle cx="156" cy="178.053173661232" r="3" fill="#007d75"/>
+<circle cx="220" cy="276.57756382226944" r="3" fill="#007d75"/>
+<circle cx="284" cy="299.9204265475273" r="3" fill="#007d75"/>
+<circle cx="348" cy="318.814510345459" r="3" fill="#007d75"/>
+<circle cx="412" cy="335.2298709154129" r="3" fill="#007d75"/>
+<circle cx="476" cy="334.38650393486023" r="3" fill="#007d75"/>
+<circle cx="540" cy="329.1389564573765" r="3" fill="#007d75"/>
+<circle cx="604" cy="337.09155866503716" r="3" fill="#007d75"/>
+<circle cx="668" cy="364.0522854924202" r="3" fill="#007d75"/>
+<circle cx="732" cy="354.77464520931244" r="3" fill="#007d75"/>
+<circle cx="796" cy="354.29436215758324" r="3" fill="#007d75"/>
+<circle cx="860" cy="350.6207751631737" r="3" fill="#007d75"/>
+<text x="640" y="40" font-size="15" text-anchor="start" fill="#007d75">追加实验 · 增强差异方向</text>
+</g></svg>

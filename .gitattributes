@@ -1,0 +1,8 @@
+* -text
+*.py diff=python
+*.pdf binary
+*.npz binary
+*.png binary
+*.svg linguist-generated=true
+*.csv linguist-generated=true
+*.json linguist-generated=true

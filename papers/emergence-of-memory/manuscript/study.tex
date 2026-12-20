@@ -1,0 +1,54 @@
+\secx{A test of updating under interference}
+\subx{Training streams and controls}
+Each synthetic story has two people, three relations (visiting, working and living) and six current locations drawn from 16 cities. Each sentence samples a person--relation pair uniformly. Its value changes to one of the other 15 cities with probability 0.48, 0.12 or 0.01 depending on the relation. One of two synonymous verbs expresses each relation. The four targets are a name, verb, city and period. Given the start symbol and earlier tokens within the sentence, a causal Transformer predicts each target with equal loss weight. There is no auxiliary memory objective.
+
+Each of 12 parallel streams reads a 512-sentence story in order, 16 sentences per optimizer step. A story boundary always clears the traces. Within a story we reset a stream at a batch boundary with probability $p\in\{0,.05,.20,1\}$. A fifth branch uses $p=.05$ and a fixed uniform mixture. Branches share the initial backbone, input stream and underlying uniform draws. The two 5\% branches receive identical reset masks. Gradients stop at each batch boundary. Even $p=1$ permits within-batch history.
+
+\subx{Frozen evaluation}
+\lead{Natural continuation.}For each seed we replay 128 sentences from each of 192 unseen stories. We predict the next location given the current name and verb. In a paired intervention, we clear all traces just before the new batch. The change in top-1 accuracy measures dependence on the retained state. Clearing can itself create an unfamiliar state, so we also compare two populated histories.
+
+\lead{Order reversal.}After a common 60-sentence prefix, two histories contain the same four statements in a different order. A query uses the other synonym for the target relation. The correct city for each person switches between histories.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Statement & History A & History B\\\midrule
+1 & Ahe lives in Linjiang. & Ahe lives in Beishan.\\
+2 & Ayue lives in Beishan. & Ayue lives in Linjiang.\\
+3 & Ahe lives in Beishan. & Ahe lives in Linjiang.\\
+4 & Ayue lives in Linjiang. & Ayue lives in Beishan.\\\midrule
+Where does Ayue reside? & \textbf{Linjiang} & \textbf{Beishan}\\
+\bottomrule
+\end{tabular}
+\end{center}
+\note{English glosses. The actual query is a sentence prefix ending in the synonymous verb.}
+
+We append 0, 16, 32, 64 or 128 identical interfering sentences to both histories. The other two relations reuse both cities and two foils in balanced blocks. Queries start a fresh batch, see no prior text, and do not write. We also test a \emph{name swap} that exchanges the two people throughout a naturally sampled target relation while retaining the city sequence. The history construction and the distribution of distractors differ between the tests.
+\clearpage
+
+\secx{What can a slow trace distinguish?}
+\subx{A bound for the order reversal}
+A long time constant helps a past contribution survive. It also gives similar weights to events a few positions apart. The four-sentence test makes this trade-off precise.
+
+Consider one first-layer trace, in exact arithmetic with no reset. Let $a,b,c,d$ denote the four write vectors of history A. The sequence for B is $c,d,a,b$. In the first layer, the write depends only on the current sentence, because activity is recorded before the local gain is applied. The two histories therefore share the same write vectors. Expanding (1) and subtracting gives
+\begin{align}
+\Delta z_0 &= (1-\rho)\{(\rho^3-\rho)(a-c)+(\rho^2-1)(b-d)\}\nonumber\\
+           &= (1-\rho)(1-\rho^2)\{\rho(c-a)+(d-b)\}.
+\end{align}
+The shared prefix cancels. After $s$ identical intervening sentences, $\Delta z_s=\rho^s\Delta z_0$. Each coordinate of a write is bounded by one in magnitude. Consequently
+\begin{equation}
+\|\Delta z_s\|_\infty \leq 2(1-\rho^2)^2\rho^s .
+\end{equation}
+For $\rho=0.94$ this upper bound falls from 0.0271 immediately to 0.00374 at 32 sentences and 0.000517 at 64. As $\rho$ approaches one, a first-layer trace becomes insensitive to this order reversal even at zero delay. For a fixed positive delay the bound is largest at $\rho=\sqrt{s/(s+4)}$. Maximizing an upper bound does not identify the best empirical decay rate.
+
+Higher layers can receive different inputs from lower layers and write different vectors for the same sentence. Equation (5) applies only to the direct first-layer path. A small state difference can still shift a prediction near a decision boundary. The bound suggests a testable role for depth. Higher layers could re-encode the assignment before the original order signal fades.
+
+\subx{A behavioral bound that applies to any architecture}
+For a fixed person, let $y_A\ne y_B$ be the two correct cities and $p_A,p_B$ the two full-vocabulary top predictions. Define $r(p;y,y')=\ind[p=y]-\ind[p=y']$. The ownership advantage $D$ in percentage points and the percentage of answers that change, $C$, are
+\[
+D=50\,\E\!\left[r(p_A;y_A,y_B)+r(p_B;y_B,y_A)\right],
+\qquad C=100\,\Pr(p_A\ne p_B).
+\]
+If the prediction is unchanged, the two terms cancel. Otherwise the magnitude of their sum is at most two. Hence $|D|\leq C$. The fraction correct under both histories, expressed as a percentage, is also at most $C$. These bounds tell us whether the output changes often enough for reliable binding to be possible. They say nothing about information that a separate decoder might extract.
+\clearpage

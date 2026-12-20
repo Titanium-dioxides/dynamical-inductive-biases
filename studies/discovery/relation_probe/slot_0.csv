@@ -1,0 +1,60 @@
+task,world,query_id,src,recipient,question,desired,orig,direct,direct_hit,direct_old,direct_margin,base,base_hit,base_old,base_margin,raw,raw_hit,raw_old,raw_margin,relation,relation_hit,relation_old,relation_margin,learned,learned_hit,learned_old,learned_margin,raw15,raw15_hit,raw15_old,raw15_margin,shuffled,shuffled_hit,shuffled_old,shuffled_margin,reversed_dims,reversed_dims_hit,reversed_dims_old,reversed_dims_margin,learned_raw,learned_raw_hit,learned_raw_old,learned_raw_margin,same_base,same_base_hit,same_base_old,same_base_margin,same_edit,same_edit_hit,same_edit_old,same_edit_margin
+slot,0,0,0,2,road knife mango,road,mango, road,1,0,3.375, mango,0,1,-13.8125, road,1,0,3.625, mango,0,1,-3.25, road,1,0,5.375, road,1,0,8.9375," ?
+",0,0,0.6875, mango,0,1,-15.8125, road,1,0,5.0, road,1,0,6.1875, road,1,0,5.125
+slot,0,1,0,2,lion gold gray,lion,gray, lion,1,0,8.0625, gray,0,1,-5.75, lion,1,0,4.375, gray,0,1,-0.25, lion,1,0,4.375, lion,1,0,8.0, cat,0,0,2.3125, gray,0,1,-8.4375, lion,1,0,4.25, lion,1,0,5.5, lion,1,0,4.0
+slot,1,0,0,2,lamp moon mouse,lamp,mouse, lamp,1,0,3.0, mouse,0,1,-10.3125, lamp,1,0,1.875, mouse,0,1,-3.0, lamp,1,0,2.75, lamp,1,0,3.75," ?
+",0,0,1.0625, mouse,0,1,-11.25, lamp,1,0,2.875, lamp,1,0,4.5, lamp,1,0,3.0
+slot,1,1,0,2,pink sand cake,pink,cake, pink,1,0,3.625, cake,0,1,-11.375, pink,1,0,3.75, cake,0,1,-1.125, pink,1,0,4.0, pink,1,0,6.3125, pink,1,0,2.5625, cake,0,1,-10.75, pink,1,0,3.875, pink,1,0,5.0625, pink,1,0,3.625
+slot,2,0,0,2,rabbit blue milk,rabbit,milk, rabbit,1,0,7.625, milk,0,1,-8.1875, rabbit,1,0,4.5, rabbit,1,0,1.25, rabbit,1,0,6.0, rabbit,1,0,7.125, rabbit,1,0,0.625, milk,0,1,-6.9375, rabbit,1,0,5.375, rabbit,1,0,2.0, rabbit,1,0,3.375
+slot,2,1,0,2,ball salt sun,ball,sun, ball,1,0,1.25, sun,0,1,-9.875, ball,1,0,2.625, sun,0,1,-1.5, ball,1,0,4.125, ball,1,0,5.625, dog,0,0,-0.4375, sun,0,1,-10.25, ball,1,0,3.75, ball,1,0,2.25, ball,1,0,1.125
+slot,3,0,0,2,wolf egg pig,wolf,pig, wolf,1,0,4.0, pig,0,1,-12.5, wolf,1,0,4.0, pig,0,1,-4.875, wolf,1,0,5.8125, wolf,1,0,8.25," ?
+",0,0,2.1875, pig,0,1,-12.4375, wolf,1,0,5.5, wolf,1,0,6.125, wolf,1,0,3.5
+slot,3,1,0,2,plane lamp ocean,plane,ocean, ocean,0,1,-0.125, ocean,0,1,-10.75, plane,1,0,4.75, ocean,0,1,-0.5, plane,1,0,5.5, plane,1,0,7.4375," ?
+",0,0,0.5, ocean,0,1,-9.125, plane,1,0,5.25, plane,1,0,9.4375, plane,1,0,5.125
+slot,4,0,0,2,tiger purple bird,tiger,bird, tiger,1,0,6.75, bird,0,1,-8.0625, tiger,1,0,6.875, tiger,1,0,3.375, tiger,1,0,8.1875, tiger,1,0,9.25, snake,0,0,1.5, bird,0,1,-7.5625, tiger,1,0,8.0, tiger,1,0,7.125, tiger,1,0,6.3125
+slot,4,1,0,2,tree tea drum,tree,drum, tree,1,0,4.75, drum,0,1,-9.875, tree,1,0,5.0, tree,1,0,1.75, tree,1,0,6.625, tree,1,0,8.5625, tree,1,0,2.1875, drum,0,1,-8.5625, tree,1,0,6.375, tree,1,0,5.0, tree,1,0,5.25
+slot,5,0,0,2,wood orange red,wood,red, wood,1,0,3.125, red,0,1,-7.625, wood,1,0,3.5, orange,0,0,0.375, wood,1,0,4.8125, wood,1,0,6.0," ?
+",0,0,-0.125, orange,0,0,-5.8125, wood,1,0,4.5, wood,1,0,5.0, wood,1,0,3.625
+slot,5,1,0,2,fox brown bike,fox,bike, fox,1,0,5.75, bike,0,1,-7.8125, fox,1,0,5.625, bike,0,1,0.0, fox,1,0,7.0, fox,1,0,8.125, fox,1,0,4.625, bike,0,1,-8.0625, fox,1,0,6.75, fox,1,0,9.125, fox,1,0,7.8125
+slot,6,0,0,2,house banana roof,house,roof, house,1,0,6.75, roof,0,1,-2.75, house,1,0,7.875, house,1,0,4.375, house,1,0,8.3125, house,1,0,9.375, house,1,0,5.125, roof,0,1,-2.375, house,1,0,8.5625, house,1,0,8.5625, house,1,0,6.375
+slot,6,1,0,2,dog pig book,dog,book, dog,1,0,3.5, book,0,1,-6.5625, dog,1,0,6.5, pig,0,0,1.625, dog,1,0,8.1875, dog,1,0,9.625, lion,0,0,4.875, book,0,1,-5.5625, dog,1,0,7.875, dog,1,0,9.75, dog,1,0,4.375
+slot,7,0,0,2,wood river coat,wood,coat, wood,1,0,3.625, coat,0,1,-8.9375, wood,1,0,6.125, river,0,0,-0.625, wood,1,0,8.1875, wood,1,0,9.4375, white,0,0,2.6875, coat,0,1,-7.3125, wood,1,0,7.8125, wood,1,0,8.0, wood,1,0,3.25
+slot,7,1,0,2,plane key brown,plane,brown, plane,1,0,3.625, brown,0,1,-5.3125, plane,1,0,7.375, key,0,0,2.875, plane,1,0,8.5625, plane,1,0,9.875, rain,0,0,1.1875, key,0,0,-4.4375, plane,1,0,8.5, plane,1,0,6.4375, plane,1,0,5.1875
+slot,8,0,0,2,cheese clock bag,cheese,bag, cheese,1,0,9.0625, bag,0,1,-8.1875, cheese,1,0,8.3125, cheese,1,0,2.5, cheese,1,0,9.6875, cheese,1,0,11.5, cheese,1,0,5.25, bag,0,1,-7.4375, cheese,1,0,9.375, cheese,1,0,8.3125, cheese,1,0,7.1875
+slot,8,1,0,2,stone pin cloud,stone,cloud, stone,1,0,2.625, cloud,0,1,-8.9375, stone,1,0,6.125, stone,1,0,0.5, stone,1,0,6.9375, stone,1,0,8.625," ?
+",0,0,1.5, cloud,0,1,-7.5625, stone,1,0,7.0, stone,1,0,6.0, stone,1,0,6.0
+slot,9,0,0,2,sand mango paper,sand,paper, sand,1,0,7.5, paper,0,1,-8.625, sand,1,0,8.0, sand,1,0,3.75, sand,1,0,8.25, sand,1,0,9.9375, box,0,0,-1.375, paper,0,1,-6.375, sand,1,0,8.3125, sand,1,0,7.5, sand,1,0,6.375
+slot,9,1,0,2,map sky chair,map,chair, map,1,0,3.625, chair,0,1,-11.4375, map,1,0,3.625, map,1,0,1.375, map,1,0,5.0, map,1,0,6.75, box,0,0,-0.9375, chair,0,1,-10.375, map,1,0,4.625, map,1,0,4.0, map,1,0,3.25
+slot,10,0,0,2,salt lamp duck,salt,duck, salt,1,0,3.875, duck,0,1,-11.1875, salt,1,0,6.8125, salt,1,0,0.25, salt,1,0,8.375, salt,1,0,10.25, fox,0,0,-0.9375, duck,0,1,-10.6875, salt,1,0,8.3125, salt,1,0,5.9375, salt,1,0,4.0
+slot,10,1,0,2,coffee rug spoon,coffee,spoon, coffee,1,0,4.625, spoon,0,1,-11.1875, coffee,1,0,5.375, coffee,1,0,1.625, coffee,1,0,7.4375, coffee,1,0,8.875, chair,0,0,1.75, spoon,0,1,-11.5625, coffee,1,0,6.75, coffee,1,0,6.1875, coffee,1,0,4.125
+slot,11,0,0,2,bed deer blue,bed,blue, bed,1,0,1.875, blue,0,1,-7.375, bed,1,0,1.75, bed,1,0,2.625, bed,1,0,2.125, bed,1,0,2.625, yellow,0,0,0.25, blue,0,1,-6.5625, bed,1,0,1.625, bed,1,0,1.625, bed,1,0,1.0
+slot,11,1,0,2,coffee bear leaf,coffee,leaf, coffee,1,0,0.875, leaf,0,1,-9.8125, coffee,1,0,3.75, leaf,0,1,-0.5, coffee,1,0,6.6875, coffee,1,0,9.125, apple,0,0,3.0, leaf,0,1,-8.8125, coffee,1,0,5.8125, coffee,1,0,7.0, coffee,1,0,3.875
+slot,12,0,0,2,sun car ring,sun,ring, sun,1,0,6.0, ring,0,1,-10.0, sun,1,0,3.875, sun,1,0,1.25, sun,1,0,6.5, sun,1,0,7.625, bag,0,0,2.1875, car,0,0,-5.6875, sun,1,0,5.5, sun,1,0,8.4375, sun,1,0,1.375
+slot,12,1,0,2,sand shoe gold,sand,gold, sand,1,0,4.875, gold,0,1,-6.0, sand,1,0,5.875, sand,1,0,2.5, sand,1,0,6.8125, sand,1,0,8.25, bag,0,0,1.3125, gold,0,1,-5.75, sand,1,0,6.5, sand,1,0,5.625, sand,1,0,5.0
+slot,13,0,0,2,table bus hill,table,hill, hill,0,1,-0.375, hill,0,1,-9.9375, table,1,0,4.5, table,1,0,0.625, table,1,0,6.0625, table,1,0,6.75, tiger,0,0,0.875, hill,0,1,-8.625, table,1,0,5.5, table,1,0,6.625, table,1,0,4.125
+slot,13,1,0,2,stone wine ocean,stone,ocean, stone,1,0,1.375, ocean,0,1,-12.0, stone,1,0,6.0625, stone,1,0,0.25, stone,1,0,8.1875, stone,1,0,10.0," ?
+",0,0,3.0, ocean,0,1,-10.875, stone,1,0,7.875, stone,1,0,7.25, stone,1,0,3.375
+slot,14,0,0,2,pig cloud fire,pig,fire, pig,1,0,2.25, fire,0,1,-11.375, pig,1,0,6.625, pig,1,0,0.25, pig,1,0,8.875, pig,1,0,10.5625," ?
+",0,0,1.625, fire,0,1,-12.4375, pig,1,0,8.8125, pig,1,0,9.5, pig,1,0,6.9375
+slot,14,1,0,2,tiger ball wall,tiger,wall, tiger,1,0,1.625, wall,0,1,-10.9375, tiger,1,0,7.5, tiger,1,0,1.0, tiger,1,0,9.4375, tiger,1,0,11.6875, lion,0,0,3.0625, wall,0,1,-11.0, tiger,1,0,9.125, tiger,1,0,8.3125, tiger,1,0,6.75
+slot,15,0,0,2,soup key mango,soup,mango, mango,0,1,-1.5, mango,0,1,-10.625, soup,1,0,1.25, mango,0,1,-2.5, soup,1,0,3.625, soup,1,0,7.0, apple,0,0,-2.1875, mango,0,1,-11.0625, soup,1,0,2.75, soup,1,0,2.0, soup,1,0,0.125
+slot,15,1,0,2,spoon sheep lamp,spoon,lamp, spoon,1,0,6.3125, lamp,0,1,-8.25, spoon,1,0,5.75, lamp,0,1,-1.25, spoon,1,0,7.6875, spoon,1,0,11.375, blue,0,0,0.25, lamp,0,1,-6.75, spoon,1,0,7.375, spoon,1,0,6.125, spoon,1,0,6.75
+slot,16,0,0,2,paper desk yellow,paper,yellow, yellow,0,1,-0.375, yellow,0,1,-8.875, paper,1,0,1.625, yellow,0,1,-2.75, paper,1,0,3.375, paper,1,0,4.625, apple,0,0,0.25, yellow,0,1,-10.3125, paper,1,0,2.875, paper,1,0,5.625, paper,1,0,1.375
+slot,16,1,0,2,car berry banana,car,banana, car,1,0,0.375, banana,0,1,-9.8125, car,1,0,0.625, banana,0,1,-1.375, car,1,0,2.5, car,1,0,3.125, apple,0,0,0.5625, banana,0,1,-9.1875, car,1,0,2.0, car,1,0,6.75, car,1,0,2.25
+slot,17,0,0,2,blue meat phone,blue,phone, blue,1,0,3.625, phone,0,1,-9.75, blue,1,0,4.375, blue,1,0,1.625, blue,1,0,5.0, blue,1,0,6.25, blue,1,0,2.1875, phone,0,1,-8.9375, blue,1,0,4.875, blue,1,0,5.125, blue,1,0,4.5
+slot,17,1,0,2,river lamp cow,river,cow, river,1,0,3.75, cow,0,1,-6.125, river,1,0,6.125, river,1,0,2.125, river,1,0,6.5625, river,1,0,8.0," ?
+",0,0,1.6875, cow,0,1,-4.875, river,1,0,6.5, river,1,0,5.75, river,1,0,6.0
+slot,18,0,0,2,house pear table,house,table, house,1,0,6.5, table,0,1,-6.8125, house,1,0,4.625, table,0,1,-0.625, house,1,0,6.0, house,1,0,7.875, red,0,0,2.5, table,0,1,-7.125, house,1,0,6.0, house,1,0,5.5625, house,1,0,4.125
+slot,18,1,0,2,cake stone tea,cake,tea, cake,1,0,4.0, tea,0,1,-6.625, cake,1,0,4.0, tea,0,1,-0.75, cake,1,0,5.375, cake,1,0,6.9375, red,0,0,0.8125, tea,0,1,-8.3125, cake,1,0,5.25, cake,1,0,1.625, cake,1,0,2.375
+slot,19,0,0,2,bread cherry cake,bread,cake, bread,1,0,0.375, cake,0,1,-9.625, bread,1,0,0.75, cake,0,1,-3.75, bread,1,0,2.75, bread,1,0,4.625," ?
+",0,0,-0.8125, cake,0,1,-8.4375, bread,1,0,2.125, bread,1,0,2.5, bread,1,0,0.875
+slot,19,1,0,2,tea peach cat,tea,cat, tea,1,0,2.875, cat,0,1,-5.125, tea,1,0,3.5, cat,0,1,-0.75, tea,1,0,5.25, tea,1,0,7.0625," ?
+",0,0,3.3125, cat,0,1,-4.375, tea,1,0,4.75, tea,1,0,4.5, tea,1,0,3.5
+slot,20,0,0,2,river train ball,river,ball, river,1,0,12.0, ball,0,1,-5.25, river,1,0,9.0625, river,1,0,6.0, river,1,0,10.1875, river,1,0,11.4375, river,1,0,4.0, ball,0,1,-0.5, river,1,0,9.75, river,1,0,5.75, river,1,0,7.625
+slot,20,1,0,2,mango rice cherry,mango,cherry, mango,1,0,6.0, cherry,0,1,-6.5, mango,1,0,5.875, mango,1,0,4.25, mango,1,0,7.125, mango,1,0,8.8125, lemon,0,0,1.5625, cherry,0,1,-4.375, mango,1,0,6.625, mango,1,0,3.125, mango,1,0,4.0
+slot,21,0,0,2,coffee apple gold,coffee,gold, coffee,1,0,6.0, gold,0,1,-6.8125, coffee,1,0,7.1875, apple,0,0,3.0, coffee,1,0,8.6875, coffee,1,0,9.9375, river,0,0,2.1875, apple,0,0,-5.0625, coffee,1,0,8.4375, coffee,1,0,5.3125, coffee,1,0,5.875
+slot,21,1,0,2,grape paper bus,grape,bus, grape,1,0,7.1875, bus,0,1,-11.5625, grape,1,0,9.625, paper,0,0,1.0, grape,1,0,12.8125, grape,1,0,14.375, river,0,0,4.5, bus,0,1,-11.9375, grape,1,0,12.625, grape,1,0,7.0625, grape,1,0,9.4375
+slot,22,0,0,2,door lime leaf,door,leaf, door,1,0,6.625, leaf,0,1,-10.9375, door,1,0,8.0, lime,0,0,0.625, door,1,0,10.375, door,1,0,11.625, river,0,0,3.125, lime,0,0,-8.25, door,1,0,9.8125, door,1,0,7.0, door,1,0,7.75
+slot,22,1,0,2,gold truck frog,gold,frog, gold,1,0,3.375, frog,0,1,-10.0625, gold,1,0,4.125, truck,0,0,-1.5, gold,1,0,6.6875, gold,1,0,7.8125, river,0,0,1.1875, frog,0,1,-7.625, gold,1,0,5.625, gold,1,0,5.25, gold,1,0,3.5
+slot,23,0,0,2,floor bus cheese,floor,cheese, floor,1,0,0.0, cheese,0,1,-11.75, floor,1,0,1.875, cheese,0,1,-1.25, floor,1,0,3.375, floor,1,0,5.0, purple,0,0,1.5, cheese,0,1,-12.125, floor,1,0,2.875, floor,1,0,3.75, floor,1,0,1.5
+slot,23,1,0,2,berry sun brown,berry,brown, sun,0,0,2.0, sun,0,0,-6.375, berry,1,0,2.25, sun,0,0,0.25, berry,1,0,3.25, berry,1,0,4.75, gray,0,0,-0.5625, sun,0,0,-6.75, berry,1,0,3.0, brown,0,1,0.0, berry,1,0,1.5

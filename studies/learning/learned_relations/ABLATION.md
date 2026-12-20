@@ -1,0 +1,2 @@
+# Exploratory ablation
+After seeing 7901-7902, keep all settings, seeds and splits of the original plan but freeze the channel offsets at zero. Use the original evaluation grid for AUC and final CE only. Compare with full learned on paired seeds. No tuning or pooling as extra seeds. Same gradient history, so this removes channel-specific coefficients, not dynamic heterogeneity from the kernels. Timing not compared to this separately executed arm.

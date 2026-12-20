@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="790" viewBox="0 0 1080 790"><rect width="1080" height="790" fill="#f7f9fc"/><g font-family="Microsoft YaHei, sans-serif">
+<text x="45" y="51" fill="#1c3349" font-size="26" text-anchor="start">连续学习中，模块协同的起伏随训练逐渐减弱</text>
+<text x="45" y="84" fill="#1c3349" font-size="15" text-anchor="start">8 个种子，每个种子切换 7 次。纵轴为当前规则固定样本上 24 对跨层模块的梯度余弦均值。</text>
+<path d="M60 117 L86 117" stroke="#007b70" stroke-width="3"/>
+<text x="95" y="122" fill="#007b70" font-size="15" text-anchor="start">新编号和新映射</text>
+<path d="M270 117 L296 117" stroke="#b35428" stroke-width="3"/>
+<text x="305" y="122" fill="#b35428" font-size="15" text-anchor="start">只换编号</text>
+<path d="M480 117 L506 117" stroke="#3c659f" stroke-width="3"/>
+<text x="515" y="122" fill="#3c659f" font-size="15" text-anchor="start">继续旧规则</text>
+<text x="210" y="165" fill="#1c3349" font-size="18" text-anchor="middle">前两次切换</text>
+<path d="M78 394.0 L342 394.0" stroke="#d6e0eb" stroke-width="1"/>
+<text x="69" y="398.0" fill="#1c3349" font-size="12" text-anchor="end">0.1</text>
+<path d="M78 333.0 L342 333.0" stroke="#d6e0eb" stroke-width="1"/>
+<text x="69" y="337.0" fill="#1c3349" font-size="12" text-anchor="end">0.2</text>
+<path d="M78 272.0 L342 272.0" stroke="#d6e0eb" stroke-width="1"/>
+<text x="69" y="276.0" fill="#1c3349" font-size="12" text-anchor="end">0.3</text>
+<path d="M78 210.99999999999997 L342 210.99999999999997" stroke="#d6e0eb" stroke-width="1"/>
+<text x="69" y="214.99999999999997" fill="#1c3349" font-size="12" text-anchor="end">0.4</text>
+<text x="78" y="417" fill="#1c3349" font-size="13" text-anchor="middle">0</text>
+<text x="122" y="417" fill="#1c3349" font-size="13" text-anchor="middle">4</text>
+<text x="166" y="417" fill="#1c3349" font-size="13" text-anchor="middle">8</text>
+<text x="210" y="417" fill="#1c3349" font-size="13" text-anchor="middle">16</text>
+<text x="254" y="417" fill="#1c3349" font-size="13" text-anchor="middle">32</text>
+<text x="298" y="417" fill="#1c3349" font-size="13" text-anchor="middle">64</text>
+<text x="342" y="417" fill="#1c3349" font-size="13" text-anchor="middle">段尾</text>
+<circle cx="78" cy="319.7894931321571" r="4" fill="#3c659f"/>
+<path d="M78 319.7894931321571 L122 321.2347333130674" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="122" cy="321.2347333130674" r="4" fill="#3c659f"/>
+<path d="M122 321.2347333130674 L166 321.03568815315765" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="166" cy="321.03568815315765" r="4" fill="#3c659f"/>
+<path d="M166 321.03568815315765 L210 323.0964146100693" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="210" cy="323.0964146100693" r="4" fill="#3c659f"/>
+<path d="M210 323.0964146100693 L254 326.48685686703783" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="254" cy="326.48685686703783" r="4" fill="#3c659f"/>
+<path d="M254 326.48685686703783 L298 329.0790528744098" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="298" cy="329.0790528744098" r="4" fill="#3c659f"/>
+<path d="M298 329.0790528744098 L342 336.98138232442943" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="342" cy="336.98138232442943" r="4" fill="#3c659f"/>
+<circle cx="78" cy="319.7894931321571" r="4" fill="#b35428"/>
+<path d="M78 319.7894931321571 L122 321.9276017588406" stroke="#b35428" stroke-width="2.5"/>
+<circle cx="122" cy="321.9276017588406" r="4" fill="#b35428"/>
+<path d="M122 321.9276017588406 L166 322.51076652441645" stroke="#b35428" stroke-width="2.5"/>
+<circle cx="166" cy="322.51076652441645" r="4" fill="#b35428"/>
+<path d="M166 322.51076652441645 L210 323.2193665224016" stroke="#b35428" stroke-width="2.5"/>
+<circle cx="210" cy="323.2193665224016" r="4" fill="#b35428"/>
+<path d="M210 323.2193665224016 L254 326.9979005391239" stroke="#b35428" stroke-width="2.5"/>
+<circle cx="254" cy="326.9979005391239" r="4" fill="#b35428"/>
+<path d="M254 326.9979005391239 L298 329.5819399883051" stroke="#b35428" stroke-width="2.5"/>
+<circle cx="298" cy="329.5819399883051" r="4" fill="#b35428"/>
+<path d="M298 329.5819399883051 L342 334.4620586596284" stroke="#b35428" stroke-width="2.5"/>
+<circle cx="342" cy="334.4620586596284" r="4" fill="#b35428"/>
+<circle cx="78" cy="319.7894931321571" r="4" fill="#007b70"/>
+<path d="M78 319.7894931321571 L122 305.88760636542855" stroke="#007b70" stroke-width="2.5"/>
+<circle cx="122" cy="305.88760636542855" r="4" fill="#007b70"/>
+<path d="M122 305.88760636542855 L166 258.98235874854436" stroke="#007b70" stroke-width="2.5"/>
+<circle cx="166" cy="258.98235874854436" r="4" fill="#007b70"/>
+<path d="M166 258.98235874854436 L210 207.54633294806507" stroke="#007b70" stroke-width="2.5"/>
+<circle cx="210" cy="207.54633294806507" r="4" fill="#007b70"/>
+<path d="M210 207.54633294806507 L254 226.566657396761" stroke="#007b70" stroke-width="2.5"/>
+<circle cx="254" cy="226.566657396761" r="4" fill="#007b70"/>
+<path d="M254 226.566657396761 L298 267.9576735664644" stroke="#007b70" stroke-width="2.5"/>
+<circle cx="298" cy="267.9576735664644" r="4" fill="#007b70"/>
+<path d="M298 267.9576735664644 L342 280.57295036463984" stroke="#007b70" stroke-width="2.5"/>
+<circle cx="342" cy="280.57295036463984" r="4" fill="#007b70"/>
+<text x="548" y="165" fill="#1c3349" font-size="18" text-anchor="middle">中间两次切换</text>
+<path d="M416 394.0 L680 394.0" stroke="#d6e0eb" stroke-width="1"/>
+<text x="407" y="398.0" fill="#1c3349" font-size="12" text-anchor="end">0.1</text>
+<path d="M416 333.0 L680 333.0" stroke="#d6e0eb" stroke-width="1"/>
+<text x="407" y="337.0" fill="#1c3349" font-size="12" text-anchor="end">0.2</text>
+<path d="M416 272.0 L680 272.0" stroke="#d6e0eb" stroke-width="1"/>
+<text x="407" y="276.0" fill="#1c3349" font-size="12" text-anchor="end">0.3</text>
+<path d="M416 210.99999999999997 L680 210.99999999999997" stroke="#d6e0eb" stroke-width="1"/>
+<text x="407" y="214.99999999999997" fill="#1c3349" font-size="12" text-anchor="end">0.4</text>
+<text x="416" y="417" fill="#1c3349" font-size="13" text-anchor="middle">0</text>
+<text x="460" y="417" fill="#1c3349" font-size="13" text-anchor="middle">4</text>
+<text x="504" y="417" fill="#1c3349" font-size="13" text-anchor="middle">8</text>
+<text x="548" y="417" fill="#1c3349" font-size="13" text-anchor="middle">16</text>
+<text x="592" y="417" fill="#1c3349" font-size="13" text-anchor="middle">32</text>
+<text x="636" y="417" fill="#1c3349" font-size="13" text-anchor="middle">64</text>
+<text x="680" y="417" fill="#1c3349" font-size="13" text-anchor="middle">段尾</text>
+<circle cx="416" cy="313.1255297894313" r="4" fill="#3c659f"/>
+<path d="M416 313.1255297894313 L460 313.1960056875081" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="460" cy="313.1960056875081" r="4" fill="#3c659f"/>
+<path d="M460 313.1960056875081 L504 315.2264588756407" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="504" cy="315.2264588756407" r="4" fill="#3c659f"/>
+<path d="M504 315.2264588756407 L548 317.47362244009616" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="548" cy="317.47362244009616" r="4" fill="#3c659f"/>
+<path d="M548 317.47362244009616 L592 314.96644919250684" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="592" cy="314.96644919250684" r="4" fill="#3c659f"/>
+<path d="M592 314.96644919250684 L636 313.09552319426075" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="636" cy="313.09552319426075" r="4" fill="#3c659f"/>
+<path d="M636 313.09552319426075 L680 317.7115198160239" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="680" cy="317.7115198160239" r="4" fill="#3c659f"/>
+<circle cx="416" cy="313.1255297894313" r="4" fill="#b35428"/>
+<path d="M416 313.1255297894313 L460 314.769094406923" stroke="#b35428" stroke-width="2.5"/>
+<circle cx="460" cy="314.769094406923" r="4" fill="#b35428"/>
+<path d="M460 314.769094406923 L504 314.818038539482" stroke="#b35428" stroke-width="2.5"/>
+<circle cx="504" cy="314.818038539482" r="4" fill="#b35428"/>
+<path d="M504 314.818038539482 L548 320.28187226471954" stroke="#b35428" stroke-width="2.5"/>
+<circle cx="548" cy="320.28187226471954" r="4" fill="#b35428"/>
+<path d="M548 320.28187226471954 L592 315.4833013428167" stroke="#b35428" stroke-width="2.5"/>
+<circle cx="592" cy="315.4833013428167" r="4" fill="#b35428"/>
+<path d="M592 315.4833013428167 L636 310.9956706592857" stroke="#b35428" stroke-width="2.5"/>
+<circle cx="636" cy="310.9956706592857" r="4" fill="#b35428"/>
+<path d="M636 310.9956706592857 L680 309.2798176393808" stroke="#b35428" stroke-width="2.5"/>
+<circle cx="680" cy="309.2798176393808" r="4" fill="#b35428"/>
+<circle cx="416" cy="313.1255297894313" r="4" fill="#007b70"/>
+<path d="M416 313.1255297894313 L460 314.728251824951" stroke="#007b70" stroke-width="2.5"/>
+<circle cx="460" cy="314.728251824951" r="4" fill="#007b70"/>
+<path d="M460 314.728251824951 L504 313.2813503108446" stroke="#007b70" stroke-width="2.5"/>
+<circle cx="504" cy="313.2813503108446" r="4" fill="#007b70"/>
+<path d="M504 313.2813503108446 L548 304.4230168387003" stroke="#007b70" stroke-width="2.5"/>
+<circle cx="548" cy="304.4230168387003" r="4" fill="#007b70"/>
+<path d="M548 304.4230168387003 L592 309.34015403846087" stroke="#007b70" stroke-width="2.5"/>
+<circle cx="592" cy="309.34015403846087" r="4" fill="#007b70"/>
+<path d="M592 309.34015403846087 L636 327.0916241840132" stroke="#007b70" stroke-width="2.5"/>
+<circle cx="636" cy="327.0916241840132" r="4" fill="#007b70"/>
+<path d="M636 327.0916241840132 L680 330.1292754815162" stroke="#007b70" stroke-width="2.5"/>
+<circle cx="680" cy="330.1292754815162" r="4" fill="#007b70"/>
+<text x="886" y="165" fill="#1c3349" font-size="18" text-anchor="middle">最后三次切换</text>
+<path d="M754 394.0 L1018 394.0" stroke="#d6e0eb" stroke-width="1"/>
+<text x="745" y="398.0" fill="#1c3349" font-size="12" text-anchor="end">0.1</text>
+<path d="M754 333.0 L1018 333.0" stroke="#d6e0eb" stroke-width="1"/>
+<text x="745" y="337.0" fill="#1c3349" font-size="12" text-anchor="end">0.2</text>
+<path d="M754 272.0 L1018 272.0" stroke="#d6e0eb" stroke-width="1"/>
+<text x="745" y="276.0" fill="#1c3349" font-size="12" text-anchor="end">0.3</text>
+<path d="M754 210.99999999999997 L1018 210.99999999999997" stroke="#d6e0eb" stroke-width="1"/>
+<text x="745" y="214.99999999999997" fill="#1c3349" font-size="12" text-anchor="end">0.4</text>
+<text x="754" y="417" fill="#1c3349" font-size="13" text-anchor="middle">0</text>
+<text x="798" y="417" fill="#1c3349" font-size="13" text-anchor="middle">4</text>
+<text x="842" y="417" fill="#1c3349" font-size="13" text-anchor="middle">8</text>
+<text x="886" y="417" fill="#1c3349" font-size="13" text-anchor="middle">16</text>
+<text x="930" y="417" fill="#1c3349" font-size="13" text-anchor="middle">32</text>
+<text x="974" y="417" fill="#1c3349" font-size="13" text-anchor="middle">64</text>
+<text x="1018" y="417" fill="#1c3349" font-size="13" text-anchor="middle">段尾</text>
+<circle cx="754" cy="349.3195529500857" r="4" fill="#3c659f"/>
+<path d="M754 349.3195529500857 L798 348.56594694048306" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="798" cy="348.56594694048306" r="4" fill="#3c659f"/>
+<path d="M798 348.56594694048306 L842 347.98832427158936" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="842" cy="347.98832427158936" r="4" fill="#3c659f"/>
+<path d="M842 347.98832427158936 L886 347.177334479121" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="886" cy="347.177334479121" r="4" fill="#3c659f"/>
+<path d="M886 347.177334479121 L930 347.2651277515009" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="930" cy="347.2651277515009" r="4" fill="#3c659f"/>
+<path d="M930 347.2651277515009 L974 348.05759899642" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="974" cy="348.05759899642" r="4" fill="#3c659f"/>
+<path d="M974 348.05759899642 L1018 350.2205678438339" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="1018" cy="350.2205678438339" r="4" fill="#3c659f"/>
+<circle cx="754" cy="349.3195529500857" r="4" fill="#b35428"/>
+<path d="M754 349.3195529500857 L798 343.19243658342907" stroke="#b35428" stroke-width="2.5"/>
+<circle cx="798" cy="343.19243658342907" r="4" fill="#b35428"/>
+<path d="M798 343.19243658342907 L842 341.56918685119103" stroke="#b35428" stroke-width="2.5"/>
+<circle cx="842" cy="341.56918685119103" r="4" fill="#b35428"/>
+<path d="M842 341.56918685119103 L886 340.05138501196296" stroke="#b35428" stroke-width="2.5"/>
+<circle cx="886" cy="340.05138501196296" r="4" fill="#b35428"/>
+<path d="M886 340.05138501196296 L930 338.76762724718395" stroke="#b35428" stroke-width="2.5"/>
+<circle cx="930" cy="338.76762724718395" r="4" fill="#b35428"/>
+<path d="M930 338.76762724718395 L974 339.33585134358304" stroke="#b35428" stroke-width="2.5"/>
+<circle cx="974" cy="339.33585134358304" r="4" fill="#b35428"/>
+<path d="M974 339.33585134358304 L1018 334.43073044185036" stroke="#b35428" stroke-width="2.5"/>
+<circle cx="1018" cy="334.43073044185036" r="4" fill="#b35428"/>
+<circle cx="754" cy="349.3195529500857" r="4" fill="#007b70"/>
+<path d="M754 349.3195529500857 L798 350.23260715709006" stroke="#007b70" stroke-width="2.5"/>
+<circle cx="798" cy="350.23260715709006" r="4" fill="#007b70"/>
+<path d="M798 350.23260715709006 L842 345.3891767651577" stroke="#007b70" stroke-width="2.5"/>
+<circle cx="842" cy="345.3891767651577" r="4" fill="#007b70"/>
+<path d="M842 345.3891767651577 L886 347.8531778187625" stroke="#007b70" stroke-width="2.5"/>
+<circle cx="886" cy="347.8531778187625" r="4" fill="#007b70"/>
+<path d="M886 347.8531778187625 L930 353.9495405295525" stroke="#007b70" stroke-width="2.5"/>
+<circle cx="930" cy="353.9495405295525" r="4" fill="#007b70"/>
+<path d="M930 353.9495405295525 L974 351.3530165198447" stroke="#007b70" stroke-width="2.5"/>
+<circle cx="974" cy="351.3530165198447" r="4" fill="#007b70"/>
+<path d="M974 351.3530165198447 L1018 341.36745187770833" stroke="#007b70" stroke-width="2.5"/>
+<circle cx="1018" cy="341.36745187770833" r="4" fill="#007b70"/>
+<text x="540" y="446" fill="#1c3349" font-size="14" text-anchor="middle">切换后更新步数（各测量点等距排列，段尾为 96–192 步）</text>
+<path d="M40 468 L1040 468" stroke="#d6e0eb" stroke-width="1"/>
+<text x="44" y="509" fill="#1c3349" font-size="21" text-anchor="start">动态控制减各对照的综合损失差，负值表示动态更好</text>
+<path d="M312.0 538 L312.0 703" stroke="#d6e0eb" stroke-width="1"/>
+<text x="312.0" y="725" fill="#1c3349" font-size="12" text-anchor="middle">-0.16</text>
+<path d="M400.0 538 L400.0 703" stroke="#d6e0eb" stroke-width="1"/>
+<text x="400.0" y="725" fill="#1c3349" font-size="12" text-anchor="middle">-0.12</text>
+<path d="M488.0 538 L488.0 703" stroke="#d6e0eb" stroke-width="1"/>
+<text x="488.0" y="725" fill="#1c3349" font-size="12" text-anchor="middle">-0.08</text>
+<path d="M576.0 538 L576.0 703" stroke="#d6e0eb" stroke-width="1"/>
+<text x="576.0" y="725" fill="#1c3349" font-size="12" text-anchor="middle">-0.04</text>
+<path d="M664 538 L664 703" stroke="#1c3349" stroke-width="1.5"/>
+<text x="664" y="725" fill="#1c3349" font-size="12" text-anchor="middle">0.00</text>
+<path d="M752.0 538 L752.0 703" stroke="#d6e0eb" stroke-width="1"/>
+<text x="752.0" y="725" fill="#1c3349" font-size="12" text-anchor="middle">0.04</text>
+<path d="M840.0 538 L840.0 703" stroke="#d6e0eb" stroke-width="1"/>
+<text x="840.0" y="725" fill="#1c3349" font-size="12" text-anchor="middle">0.08</text>
+<path d="M287.56294635346404 554 L700.6374941874934 554" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="494.1002202704787" cy="554" r="5" fill="#007b70"/>
+<text x="60" y="559" fill="#1c3349" font-size="16" text-anchor="start">标准网络</text>
+<text x="1020" y="559" fill="#1c3349" font-size="16" text-anchor="end">-0.0772</text>
+<path d="M507.269201441291 588 L804.9020987848025 588" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="656.0856501130468" cy="588" r="5" fill="#007b70"/>
+<text x="60" y="593" fill="#1c3349" font-size="16" text-anchor="start">固定 0.7374</text>
+<text x="1020" y="593" fill="#1c3349" font-size="16" text-anchor="end">-0.0036</text>
+<path d="M517.660822857667 622 L736.3851563826969 622" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="627.0229896201819" cy="622" r="5" fill="#007b70"/>
+<text x="60" y="627" fill="#1c3349" font-size="16" text-anchor="start">固定 0.5</text>
+<text x="1020" y="627" fill="#1c3349" font-size="16" text-anchor="end">-0.0168</text>
+<path d="M475.61337190704074 656 L773.0564423616379 656" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="624.3349071343393" cy="656" r="5" fill="#007b70"/>
+<text x="60" y="661" fill="#1c3349" font-size="16" text-anchor="start">同种子全程均值</text>
+<text x="1020" y="661" fill="#1c3349" font-size="16" text-anchor="end">-0.0180</text>
+<path d="M479.1991601944819 690 L823.5220781943447 690" stroke="#3c659f" stroke-width="2.5"/>
+<circle cx="651.3606191944133" cy="690" r="5" fill="#007b70"/>
+<text x="60" y="695" fill="#1c3349" font-size="16" text-anchor="start">跨种子回放</text>
+<text x="1020" y="695" fill="#1c3349" font-size="16" text-anchor="end">-0.0057</text>
+<text x="48" y="764" fill="#1c3349" font-size="15" text-anchor="start">点为配对均值，线为双侧 95% t 区间。16 个独立训练流，跨种子回放按 8 对计算。全部区间均跨过零。</text>
+</g></svg>

@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<g font-family="Microsoft YaHei, sans-serif" fill="#183145">
+<text x="36" y="44" font-size="25" font-weight="600" text-anchor="start" fill="#183145">移植同一套梯度更新规则，学习效率如何变化？</text>
+<text x="36" y="74" font-size="15" font-weight="400" text-anchor="start" fill="#183145">相对各自标准 AdamW 的均值变化   /   绿色表示降低   /   * 表示配对差的 95% 区间不含零</text>
+<text x="361" y="119" font-size="18" font-weight="600" text-anchor="middle" fill="#183145">迁移策略</text>
+<text x="716" y="119" font-size="18" font-weight="600" text-anchor="middle" fill="#183145">单系数分组版</text>
+<text x="272" y="150" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">曲线损失</text>
+<text x="450" y="150" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">训练耗时</text>
+<text x="628" y="150" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">曲线损失</text>
+<text x="806" y="150" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">训练耗时</text>
+<text x="82" y="150" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">任务</text>
+<text x="155" y="150" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">宽度</text>
+<text x="972" y="119" font-size="18" font-weight="600" text-anchor="middle" fill="#183145">单系数版</text>
+<text x="972" y="150" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">达标样本数</text>
+<text x="82" y="187" font-size="16" font-weight="400" text-anchor="middle" fill="#183145">手写数字</text>
+<text x="155" y="187" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">48</text>
+<rect x="190" y="166" rx="4" width="164" height="32" fill="#007b6d" opacity="0.17846228841339884"/>
+<text x="272" y="188" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-8.2% *</text>
+<rect x="368" y="166" rx="4" width="164" height="32" fill="#b34322" opacity="0.27"/>
+<text x="450" y="188" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+18.3% *</text>
+<rect x="546" y="166" rx="4" width="164" height="32" fill="#007b6d" opacity="0.14532022642898823"/>
+<text x="628" y="188" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-5.4% *</text>
+<rect x="724" y="166" rx="4" width="164" height="32" fill="#b34322" opacity="0.1829613393361837"/>
+<text x="806" y="188" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+8.6% *</text>
+<rect x="890" y="166" rx="4" width="164" height="32" fill="#007b6d" opacity="0.14896551724137935"/>
+<text x="972" y="188" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-5.7% *</text>
+<text x="82" y="229" font-size="16" font-weight="400" text-anchor="middle" fill="#183145">手写数字</text>
+<text x="155" y="229" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">96</text>
+<rect x="190" y="208" rx="4" width="164" height="32" fill="#007b6d" opacity="0.23497640727785923"/>
+<text x="272" y="230" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-12.9% *</text>
+<rect x="368" y="208" rx="4" width="164" height="32" fill="#b34322" opacity="0.27"/>
+<text x="450" y="230" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+34.4% *</text>
+<rect x="546" y="208" rx="4" width="164" height="32" fill="#007b6d" opacity="0.18245138512060485"/>
+<text x="628" y="230" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-8.5% *</text>
+<rect x="724" y="208" rx="4" width="164" height="32" fill="#b34322" opacity="0.22216803747987823"/>
+<text x="806" y="230" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+11.8% *</text>
+<rect x="890" y="208" rx="4" width="164" height="32" fill="#007b6d" opacity="0.14206896551724138"/>
+<text x="972" y="230" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-5.2%</text>
+<text x="82" y="271" font-size="16" font-weight="400" text-anchor="middle" fill="#183145">序列排序</text>
+<text x="155" y="271" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">48</text>
+<rect x="190" y="250" rx="4" width="164" height="32" fill="#007b6d" opacity="0.12328843949464077"/>
+<text x="272" y="272" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-3.6% *</text>
+<rect x="368" y="250" rx="4" width="164" height="32" fill="#b34322" opacity="0.2680928132630187"/>
+<text x="450" y="272" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+15.7% *</text>
+<rect x="546" y="250" rx="4" width="164" height="32" fill="#007b6d" opacity="0.1063339504429999"/>
+<text x="628" y="272" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-2.2% *</text>
+<rect x="724" y="250" rx="4" width="164" height="32" fill="#b34322" opacity="0.1709588514535691"/>
+<text x="806" y="272" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+7.6% *</text>
+<rect x="890" y="250" rx="4" width="164" height="32" fill="#007b6d" opacity="0.09558441558441559"/>
+<text x="972" y="272" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-1.3%</text>
+<text x="82" y="313" font-size="16" font-weight="400" text-anchor="middle" fill="#183145">序列排序</text>
+<text x="155" y="313" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">96</text>
+<rect x="190" y="292" rx="4" width="164" height="32" fill="#007b6d" opacity="0.219546915337738"/>
+<text x="272" y="314" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-11.6% *</text>
+<rect x="368" y="292" rx="4" width="164" height="32" fill="#b34322" opacity="0.27"/>
+<text x="450" y="314" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+29.5% *</text>
+<rect x="546" y="292" rx="4" width="164" height="32" fill="#007b6d" opacity="0.17770041451088378"/>
+<text x="628" y="314" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-8.1% *</text>
+<rect x="724" y="292" rx="4" width="164" height="32" fill="#b34322" opacity="0.17939723515781783"/>
+<text x="806" y="314" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+8.3% *</text>
+<rect x="890" y="292" rx="4" width="164" height="32" fill="#7a8994" opacity="0.08"/>
+<text x="972" y="314" font-size="16" font-weight="600" text-anchor="middle" fill="#7a8994">0.0%</text>
+<text x="82" y="355" font-size="16" font-weight="400" text-anchor="middle" fill="#183145">键值检索</text>
+<text x="155" y="355" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">48</text>
+<rect x="190" y="334" rx="4" width="164" height="32" fill="#007b6d" opacity="0.12860470019500359"/>
+<text x="272" y="356" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-4.1% *</text>
+<rect x="368" y="334" rx="4" width="164" height="32" fill="#b34322" opacity="0.27"/>
+<text x="450" y="356" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+20.5% *</text>
+<rect x="546" y="334" rx="4" width="164" height="32" fill="#007b6d" opacity="0.1359509556050807"/>
+<text x="628" y="356" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-4.7% *</text>
+<rect x="724" y="334" rx="4" width="164" height="32" fill="#b34322" opacity="0.19790785026800894"/>
+<text x="806" y="356" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+9.8% *</text>
+<rect x="890" y="334" rx="4" width="164" height="32" fill="#007b6d" opacity="0.13249999999999995"/>
+<text x="972" y="356" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-4.4% *</text>
+<text x="82" y="397" font-size="16" font-weight="400" text-anchor="middle" fill="#183145">键值检索</text>
+<text x="155" y="397" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">96</text>
+<rect x="190" y="376" rx="4" width="164" height="32" fill="#007b6d" opacity="0.11889170876541548"/>
+<text x="272" y="398" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-3.2% *</text>
+<rect x="368" y="376" rx="4" width="164" height="32" fill="#b34322" opacity="0.27"/>
+<text x="450" y="398" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+37.5% *</text>
+<rect x="546" y="376" rx="4" width="164" height="32" fill="#007b6d" opacity="0.12468727279677921"/>
+<text x="628" y="398" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-3.7% *</text>
+<rect x="724" y="376" rx="4" width="164" height="32" fill="#b34322" opacity="0.23900632249426795"/>
+<text x="806" y="398" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+13.3% *</text>
+<rect x="890" y="376" rx="4" width="164" height="32" fill="#007b6d" opacity="0.1107692307692308"/>
+<text x="972" y="398" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-2.6%</text>
+<path d="M35 442 H1045" stroke="#bccad2"/>
+<text x="36" y="484" font-size="22" font-weight="600" text-anchor="start" fill="#183145">合并 Q、K、V 投影之后</text>
+<text x="36" y="513" font-size="15" font-weight="400" text-anchor="start" fill="#183145">新种子，宽度 48。前三列与原始模型比较，最后两列与只合并投影的模型比较。</text>
+<text x="272" y="553" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">曲线损失</text>
+<text x="448" y="553" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">训练耗时</text>
+<text x="624" y="553" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">达标样本数</text>
+<text x="800" y="553" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">曲线损失</text>
+<text x="976" y="553" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">训练耗时</text>
+<text x="92" y="594" font-size="16" font-weight="400" text-anchor="middle" fill="#183145">手写数字</text>
+<rect x="190" y="573" rx="4" width="164" height="32" fill="#007b6d" opacity="0.11302301227341865"/>
+<text x="272" y="595" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-2.8% *</text>
+<rect x="366" y="573" rx="4" width="164" height="32" fill="#b34322" opacity="0.09605606599794572"/>
+<text x="448" y="595" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+1.3%</text>
+<rect x="542" y="573" rx="4" width="164" height="32" fill="#007b6d" opacity="0.09411764705882349"/>
+<text x="624" y="595" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-1.2%</text>
+<rect x="718" y="573" rx="4" width="164" height="32" fill="#007b6d" opacity="0.11302304106514793"/>
+<text x="800" y="595" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-2.8% *</text>
+<rect x="894" y="573" rx="4" width="164" height="32" fill="#b34322" opacity="0.14461383435195768"/>
+<text x="976" y="595" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+5.4% *</text>
+<text x="92" y="637" font-size="16" font-weight="400" text-anchor="middle" fill="#183145">序列排序</text>
+<rect x="190" y="616" rx="4" width="164" height="32" fill="#007b6d" opacity="0.0988464409108967"/>
+<text x="272" y="638" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-1.6% *</text>
+<rect x="366" y="616" rx="4" width="164" height="32" fill="#b34322" opacity="0.12135451592251105"/>
+<text x="448" y="638" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+3.4% *</text>
+<rect x="542" y="616" rx="4" width="164" height="32" fill="#7a8994" opacity="0.08"/>
+<text x="624" y="638" font-size="16" font-weight="600" text-anchor="middle" fill="#7a8994">0.0%</text>
+<rect x="718" y="616" rx="4" width="164" height="32" fill="#007b6d" opacity="0.09884285401667585"/>
+<text x="800" y="638" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-1.6% *</text>
+<rect x="894" y="616" rx="4" width="164" height="32" fill="#b34322" opacity="0.15122622511658143"/>
+<text x="976" y="638" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+5.9% *</text>
+<text x="92" y="680" font-size="16" font-weight="400" text-anchor="middle" fill="#183145">键值检索</text>
+<rect x="190" y="659" rx="4" width="164" height="32" fill="#007b6d" opacity="0.10805357030124377"/>
+<text x="272" y="681" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-2.3% *</text>
+<rect x="366" y="659" rx="4" width="164" height="32" fill="#007b6d" opacity="0.09769725650528785"/>
+<text x="448" y="681" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-1.5%</text>
+<rect x="542" y="659" rx="4" width="164" height="32" fill="#007b6d" opacity="0.12499999999999997"/>
+<text x="624" y="681" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-3.7% *</text>
+<rect x="718" y="659" rx="4" width="164" height="32" fill="#007b6d" opacity="0.10805356201047636"/>
+<text x="800" y="681" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-2.3% *</text>
+<rect x="894" y="659" rx="4" width="164" height="32" fill="#b34322" opacity="0.1403524927636168"/>
+<text x="976" y="681" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+5.0% *</text>
+<path d="M35 710 H1045" stroke="#bccad2"/>
+<text x="36" y="751" font-size="22" font-weight="600" text-anchor="start" fill="#183145">前馈层从 192 缩到 128，保留单系数更新</text>
+<text x="36" y="780" font-size="15" font-weight="400" text-anchor="start" fill="#183145">新种子，宽度 96。前三列与原始模型比较，最后两列与合并投影且缩小前馈层的无偏置模型比较。</text>
+<text x="272" y="820" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">曲线损失</text>
+<text x="448" y="820" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">训练耗时</text>
+<text x="624" y="820" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">达标样本数</text>
+<text x="800" y="820" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">曲线损失</text>
+<text x="976" y="820" font-size="15" font-weight="400" text-anchor="middle" fill="#183145">训练耗时</text>
+<text x="92" y="861" font-size="16" font-weight="400" text-anchor="middle" fill="#183145">手写数字</text>
+<rect x="190" y="840" rx="4" width="164" height="32" fill="#007b6d" opacity="0.16777116027655564"/>
+<text x="272" y="862" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-7.3% *</text>
+<rect x="366" y="840" rx="4" width="164" height="32" fill="#007b6d" opacity="0.10022677515815934"/>
+<text x="448" y="862" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-1.7%</text>
+<rect x="542" y="840" rx="4" width="164" height="32" fill="#007b6d" opacity="0.14428571428571432"/>
+<text x="624" y="862" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-5.4%</text>
+<rect x="718" y="840" rx="4" width="164" height="32" fill="#007b6d" opacity="0.13194234812660358"/>
+<text x="800" y="862" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-4.3% *</text>
+<rect x="894" y="840" rx="4" width="164" height="32" fill="#b34322" opacity="0.1503706358825304"/>
+<text x="976" y="862" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+5.9% *</text>
+<text x="92" y="904" font-size="16" font-weight="400" text-anchor="middle" fill="#183145">序列排序</text>
+<rect x="190" y="883" rx="4" width="164" height="32" fill="#007b6d" opacity="0.08291413839213406"/>
+<text x="272" y="905" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-0.2%</text>
+<rect x="366" y="883" rx="4" width="164" height="32" fill="#007b6d" opacity="0.19754972280917654"/>
+<text x="448" y="905" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-9.8% *</text>
+<rect x="542" y="883" rx="4" width="164" height="32" fill="#7a8994" opacity="0.08"/>
+<text x="624" y="905" font-size="16" font-weight="600" text-anchor="middle" fill="#7a8994">0.0%</text>
+<rect x="718" y="883" rx="4" width="164" height="32" fill="#007b6d" opacity="0.11627742659836342"/>
+<text x="800" y="905" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-3.0% *</text>
+<rect x="894" y="883" rx="4" width="164" height="32" fill="#b34322" opacity="0.1412851593273274"/>
+<text x="976" y="905" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+5.1% *</text>
+<text x="92" y="947" font-size="16" font-weight="400" text-anchor="middle" fill="#183145">键值检索</text>
+<rect x="190" y="926" rx="4" width="164" height="32" fill="#007b6d" opacity="0.11598373964959002"/>
+<text x="272" y="948" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-3.0% *</text>
+<rect x="366" y="926" rx="4" width="164" height="32" fill="#007b6d" opacity="0.10631362309383666"/>
+<text x="448" y="948" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-2.2% *</text>
+<rect x="542" y="926" rx="4" width="164" height="32" fill="#007b6d" opacity="0.09499999999999995"/>
+<text x="624" y="948" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-1.2%</text>
+<rect x="718" y="926" rx="4" width="164" height="32" fill="#007b6d" opacity="0.10535838156575072"/>
+<text x="800" y="948" font-size="16" font-weight="600" text-anchor="middle" fill="#007b6d">-2.1% *</text>
+<rect x="894" y="926" rx="4" width="164" height="32" fill="#b34322" opacity="0.17091418529557256"/>
+<text x="976" y="948" font-size="16" font-weight="600" text-anchor="middle" fill="#b34322">+7.6% *</text>
+<text x="36" y="1023" font-size="14" font-weight="400" text-anchor="start" fill="#183145">曲线损失为 160 步内留出集交叉熵的梯形平均。各项均用 8 个配对种子，区间未做多重比较校正。</text>
+<text x="36" y="1049" font-size="14" font-weight="400" text-anchor="start" fill="#183145">达标样本数按每 4 步观测，包含重复呈现。耗时仅为本机单线程训练时间，排除评估。</text>
+</g></svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="694" viewBox="0 0 960 694">
+<rect width="100%" height="100%" fill="#fafbfc"/>
+<g font-family="Microsoft YaHei, sans-serif" fill="#243a4a">
+<text x="44" y="40" font-size="22" fill="#243a4a" text-anchor="start">相对标准 AdamW 的泛化交叉熵变化</text>
+<text x="44" y="68" font-size="14" fill="#243a4a" text-anchor="start">8 个配对种子的均值 · 低于零表示改善</text>
+<polyline points="100.00,310.00 902.56,310.00" stroke="#dde5e8" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="87" y="315.0" font-size="13" fill="#243a4a" text-anchor="end">-0.06</text>
+<polyline points="100.00,267.40 902.56,267.40" stroke="#dde5e8" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="87" y="272.4" font-size="13" fill="#243a4a" text-anchor="end">-0.04</text>
+<polyline points="100.00,224.80 902.56,224.80" stroke="#dde5e8" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="87" y="229.8" font-size="13" fill="#243a4a" text-anchor="end">-0.02</text>
+<polyline points="100.00,182.20 902.56,182.20" stroke="#617889" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="87" y="187.2" font-size="13" fill="#243a4a" text-anchor="end">0.00</text>
+<polyline points="100.00,139.60 902.56,139.60" stroke="#dde5e8" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="87" y="144.6" font-size="13" fill="#243a4a" text-anchor="end">0.02</text>
+<polyline points="100.00,97.00 902.56,97.00" stroke="#dde5e8" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="87" y="101.99999999999997" font-size="13" fill="#243a4a" text-anchor="end">0.04</text>
+<text x="100.0" y="333" font-size="13" fill="#243a4a" text-anchor="middle">0</text>
+<text x="233.76" y="333" font-size="13" fill="#243a4a" text-anchor="middle">32</text>
+<text x="367.52" y="333" font-size="13" fill="#243a4a" text-anchor="middle">64</text>
+<text x="501.28" y="333" font-size="13" fill="#243a4a" text-anchor="middle">96</text>
+<text x="635.04" y="333" font-size="13" fill="#243a4a" text-anchor="middle">128</text>
+<text x="768.8" y="333" font-size="13" fill="#243a4a" text-anchor="middle">160</text>
+<text x="902.56" y="333" font-size="13" fill="#243a4a" text-anchor="middle">192</text>
+<polyline points="448.00,53.00 470.00,53.00" stroke="#c26021" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<text x="478" y="57" font-size="14" fill="#243a4a" text-anchor="start">固定强度</text>
+<polyline points="100.00,182.20 166.88,122.81 233.76,164.66 300.64,190.91 367.52,203.66 434.40,205.61 501.28,202.05 568.16,208.48 635.04,210.73 701.92,218.75 768.80,214.69 835.68,227.58 902.56,220.06" stroke="#c26021" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polyline points="566.00,53.00 588.00,53.00" stroke="#82929e" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<text x="596" y="57" font-size="14" fill="#243a4a" text-anchor="start">打乱历史</text>
+<polyline points="100.00,182.20 166.88,183.24 233.76,181.12 300.64,181.48 367.52,182.52 434.40,179.71 501.28,183.05 568.16,180.95 635.04,191.78 701.92,188.10 768.80,183.75 835.68,183.54 902.56,204.06" stroke="#82929e" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polyline points="684.00,53.00 706.00,53.00" stroke="#4e68ad" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<text x="714" y="57" font-size="14" fill="#243a4a" text-anchor="start">仅矩阵系数</text>
+<polyline points="100.00,182.20 166.88,187.31 233.76,195.41 300.64,198.70 367.52,209.88 434.40,214.00 501.28,219.05 568.16,235.98 635.04,232.08 701.92,243.66 768.80,229.33 835.68,242.52 902.56,272.07" stroke="#4e68ad" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polyline points="802.00,53.00 824.00,53.00" stroke="#007d70" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<text x="832" y="57" font-size="14" fill="#243a4a" text-anchor="start">完整学习</text>
+<polyline points="100.00,182.20 166.88,193.69 233.76,194.59 300.64,197.52 367.52,210.63 434.40,211.09 501.28,215.52 568.16,231.06 635.04,235.35 701.92,244.42 768.80,238.79 835.68,247.58 902.56,287.58" stroke="#007d70" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<text x="500" y="357" font-size="14" fill="#243a4a" text-anchor="middle">训练步数</text>
+<text x="44" y="406" font-size="21" fill="#243a4a" text-anchor="start">每个通道的关系强度</text>
+<text x="44" y="434" font-size="14" fill="#243a4a" text-anchor="start">同一行的正系数和、负系数绝对值和分别取平均。仅统计完整学习组。</text>
+<polyline points="678.00,401.00 700.00,401.00" stroke="#007d70" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<text x="708" y="405" font-size="14" fill="#243a4a" text-anchor="start">共享方向</text>
+<polyline points="796.00,401.00 818.00,401.00" stroke="#c26021" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<text x="826" y="405" font-size="14" fill="#243a4a" text-anchor="start">差异方向</text>
+<text x="265.9" y="471" font-size="16" fill="#243a4a" text-anchor="middle">注意力投影</text>
+<polyline points="85.00,624.00 446.80,624.00" stroke="#dde5e8" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="76.0" y="628" font-size="13" fill="#243a4a" text-anchor="end">0.0</text>
+<polyline points="85.00,586.60 446.80,586.60" stroke="#dde5e8" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="76.0" y="590.6" font-size="13" fill="#243a4a" text-anchor="end">0.2</text>
+<polyline points="85.00,549.20 446.80,549.20" stroke="#dde5e8" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="76.0" y="553.2" font-size="13" fill="#243a4a" text-anchor="end">0.4</text>
+<polyline points="85.00,511.80 446.80,511.80" stroke="#dde5e8" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="76.0" y="515.8" font-size="13" fill="#243a4a" text-anchor="end">0.6</text>
+<text x="85.0" y="648" font-size="13" fill="#243a4a" text-anchor="middle">12</text>
+<text x="189.51999999999998" y="648" font-size="13" fill="#243a4a" text-anchor="middle">64</text>
+<text x="318.15999999999997" y="648" font-size="13" fill="#243a4a" text-anchor="middle">128</text>
+<text x="446.79999999999995" y="648" font-size="13" fill="#243a4a" text-anchor="middle">192</text>
+<polyline points="85.00,579.15 93.04,575.46 101.08,571.03 109.12,565.15 117.16,563.00 125.20,561.88 133.24,560.54 141.28,559.29 149.32,557.99 157.36,556.82 165.40,556.13 173.44,554.77 181.48,553.88 189.52,552.92 197.56,551.28 205.60,549.64 213.64,548.87 221.68,548.21 229.72,547.30 237.76,546.85 245.80,547.09 253.84,547.59 261.88,547.82 269.92,548.13 277.96,548.09 286.00,548.16 294.04,548.01 302.08,548.49 310.12,549.50 318.16,549.96 326.20,550.19 334.24,550.17 342.28,549.81 350.32,549.65 358.36,549.39 366.40,549.05 374.44,549.10 382.48,549.13 390.52,549.66 398.56,550.06 406.60,550.04 414.64,550.22 422.68,549.90 430.72,550.01 438.76,550.21 446.80,550.30" stroke="#007d70" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<polyline points="85.00,577.71 93.04,573.03 101.08,567.05 109.12,559.50 117.16,556.68 125.20,554.94 133.24,553.63 141.28,553.21 149.32,552.47 157.36,551.93 165.40,551.39 173.44,550.17 181.48,549.27 189.52,547.92 197.56,546.23 205.60,544.44 213.64,542.52 221.68,541.32 229.72,540.06 237.76,539.71 245.80,539.50 253.84,538.64 261.88,538.27 269.92,538.24 277.96,538.53 286.00,538.49 294.04,538.29 302.08,537.93 310.12,537.19 318.16,536.94 326.20,536.85 334.24,537.05 342.28,537.51 350.32,537.61 358.36,537.72 366.40,537.98 374.44,538.04 382.48,538.08 390.52,538.37 398.56,538.07 406.60,537.66 414.64,537.43 422.68,537.59 430.72,537.36 438.76,537.76 446.80,537.85" stroke="#c26021" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<text x="720.9" y="471" font-size="16" fill="#243a4a" text-anchor="middle">前馈投影</text>
+<polyline points="540.00,624.00 901.80,624.00" stroke="#dde5e8" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="531.0" y="628" font-size="13" fill="#243a4a" text-anchor="end">0.0</text>
+<polyline points="540.00,586.60 901.80,586.60" stroke="#dde5e8" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="531.0" y="590.6" font-size="13" fill="#243a4a" text-anchor="end">0.2</text>
+<polyline points="540.00,549.20 901.80,549.20" stroke="#dde5e8" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="531.0" y="553.2" font-size="13" fill="#243a4a" text-anchor="end">0.4</text>
+<polyline points="540.00,511.80 901.80,511.80" stroke="#dde5e8" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="531.0" y="515.8" font-size="13" fill="#243a4a" text-anchor="end">0.6</text>
+<text x="540.0" y="648" font-size="13" fill="#243a4a" text-anchor="middle">12</text>
+<text x="644.52" y="648" font-size="13" fill="#243a4a" text-anchor="middle">64</text>
+<text x="773.16" y="648" font-size="13" fill="#243a4a" text-anchor="middle">128</text>
+<text x="901.8" y="648" font-size="13" fill="#243a4a" text-anchor="middle">192</text>
+<polyline points="540.00,575.68 548.04,564.16 556.08,552.37 564.12,553.76 572.16,559.34 580.20,560.16 588.24,560.50 596.28,561.24 604.32,562.24 612.36,562.52 620.40,564.60 628.44,564.91 636.48,565.75 644.52,565.64 652.56,566.15 660.60,566.94 668.64,567.27 676.68,567.34 684.72,569.01 692.76,570.96 700.80,573.32 708.84,574.45 716.88,575.43 724.92,576.11 732.96,576.89 741.00,577.30 749.04,577.41 757.08,577.67 765.12,576.88 773.16,577.67 781.20,578.61 789.24,579.41 797.28,579.34 805.32,579.25 813.36,578.13 821.40,577.50 829.44,578.86 837.48,580.89 845.52,580.19 853.56,576.58 861.60,577.33 869.64,578.35 877.68,579.81 885.72,579.01 893.76,578.34 901.80,576.52" stroke="#007d70" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<polyline points="540.00,586.02 548.04,581.86 556.08,580.00 564.12,568.62 572.16,559.04 580.20,551.18 588.24,545.80 596.28,543.07 604.32,540.91 612.36,539.07 620.40,536.40 628.44,532.90 636.48,528.61 644.52,525.78 652.56,522.58 660.60,519.99 668.64,517.51 676.68,516.35 684.72,514.27 692.76,512.32 700.80,510.16 708.84,509.31 716.88,508.36 724.92,508.05 732.96,507.72 741.00,507.64 749.04,508.02 757.08,508.00 765.12,508.70 773.16,508.40 781.20,508.24 789.24,508.16 797.28,508.71 805.32,509.09 813.36,509.67 821.40,510.33 829.44,509.26 837.48,507.59 845.52,508.95 853.56,512.31 861.60,512.02 869.64,510.93 877.68,509.16 885.72,509.98 893.76,511.15 901.80,512.88" stroke="#c26021" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<text x="480" y="677" font-size="14" fill="#243a4a" text-anchor="middle">训练步数</text>
+</g></svg>

@@ -1,0 +1,7 @@
+# Rotating local activity traces, phase I
+
+Use the previous gap-only synthetic stream. Paired seeds 91301, 91302 and 91303, width 64 vs 128, head dimension 32, three layers. Off, linked and rotor share initial tensors within each seed and width. Only the slow edge trace rotates, by 2 pi / 16 per event for the rotor, in fixed consecutive coordinate pairs. Zero state, no previous text, no absolute time token. Read-time coordinates clamped to [-1,1] before modulation. All rules execute the same batched implementation. Off masks all state reads. Other rates and adaptation are unchanged.
+
+49,152 steps per model. Primary endpoint is full-vocabulary owner advantage D at 32 collision events, final width 128 rotor minus linked. Compare width effects at matched steps, 36,864 vs 49,152, and shorter delays. Report individual paired results. Three seeds give exploratory estimates only. Test the effect of disabling and reversing rotation in frozen models. Keep last-stated-city retrieval separate from ordinary city prediction and phase/counting diagnostics.
+
+Measure FFN input gradient / weight norms, normalized Adam direction and alignment every 32 updates, per-layer activity stability and slow mixture every 256. Inspect independent held-out gradients at checkpoints. No stopping or model selection on test outcomes. Control any clock/count probes for event content and out-of-range generalization. Extra diagnostic tasks are exploratory.

@@ -1,0 +1,29 @@
+# 神经网络自组织的动力学归纳偏置
+
+张泽壑（Zehe Zhang） · 吉林大学  
+[English](README.md) · [研究索引](studies/README.md) · [复现说明](REPRODUCE.md) · [中文博客](docs/blog.zh.md)
+
+如果把训练网络比作培育一棵树，我们可以研究树的基因，也可以设计它脚下的土壤。假设一条根刚从某处吸收过养分，下一次经过那里时就更容易再次获得养分。长期生长之后，根系会形成怎样的分工？
+
+这个系列研究的问题是，**一次计算，应该怎样改变下一次计算发生的条件？**
+
+## 第一篇工作论文 · On the Emergence of Memory
+
+[英文 PDF](papers/emergence-of-memory/On-the-Emergence-of-Memory.pdf) · [中文稿](papers/emergence-of-memory/DRAFT.zh.md) · [数学描述](papers/emergence-of-memory/MATH.zh.md) · [实验协议](experiments/ordered-memory/PROTOCOL.md) · [逐种子结果](papers/emergence-of-memory/manuscript/data/ordered.csv)
+
+模型读完一句合成故事就丢弃明文和注意力缓存。前馈层留下局部活动与协作关系的痕迹。读到下一句时，这些痕迹调整成对通道的相对增益。训练只用下一词预测损失。测试时冻结全部参数，痕迹继续变化。
+
+**模型会使用过去的信息，但人物归属仍然容易丢失。** 在论文收录的前 6 个种子中，训练时保持同一故事连续的模型，测试时保留痕迹能答对 23.52% 的新批次首句地点，清空痕迹后为 7.29%。把相同事件的先后次序交换，插入 32 句干扰，然后用相同问题分别询问两段历史。连续训练组的 6,912 对问题中，没有一对两边都答对。
+
+![时间尺度、地点预测与绑定的训练曲线](papers/emergence-of-memory/figure1.png)
+
+计划共 12 个种子。主实验快照截至 393,216 步，另列 95101 号种子至 589,824 步的探索性续训。当前结果尚不能确立自适应混合优于固定混合。
+
+## 沿着问题阅读
+
+1. [从已训练模型寻找可迁移的计算关系](studies/discovery/binding_probe/)。哪些行为能被提取，换任务之后还能执行吗？
+2. [从梯度共享到跨层分工](studies/learning/roles/RESULTS.md)。在[持续遇到新规则](studies/learning/continual/RESULTS.md)时，动态耦合能否超过固定衰减？
+3. [从短时活动延续到跨批记忆](experiments/ordered-memory/)。能否区分历史敏感性、内容保留和关系绑定？
+4. [从剪切、反射到上层控制的旋转](experiments/controlled-rotation/)。在专门训练下能够实现的寻址，会不会仅从语言预测训练中出现？本次快照有 4 个种子达到终点，直接作答接近四选一机会水平。
+
+仓库根目录运行 `python verify.py` 可用 CPU 核查论文数据和两组实验源码。早期实验的收录范围见[完整索引](studies/README.md)。[原技术报告仓库](https://github.com/Titanium-dioxides/local-activity-traces)独立保留。

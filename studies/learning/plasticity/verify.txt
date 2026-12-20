@@ -1,0 +1,6 @@
+Model logits agree exactly. True gradient and moment-preconditioned proposal checked separately.
+Matrices 24 shared pairs 245 gradient max error 1.862645149230957e-09 step max error 7.683411240577698e-09
+contrast maximum error 4.656612873077393e-10
+Matrices 8 shared pairs 133 gradient max error 1.862645149230957e-09 step max error 7.916241884231567e-09
+contrast maximum error 4.656612873077393e-10
+PASS

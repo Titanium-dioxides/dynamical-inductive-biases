@@ -1,0 +1,111 @@
+task,world,query_id,src,recipient,question,desired,orig,direct,direct_hit,direct_old,direct_margin,base,base_hit,base_old,base_margin,raw,raw_hit,raw_old,raw_margin,relation,relation_hit,relation_old,relation_margin,learned,learned_hit,learned_old,learned_margin,raw15,raw15_hit,raw15_old,raw15_margin,shuffled,shuffled_hit,shuffled_old,shuffled_margin,reversed_dims,reversed_dims_hit,reversed_dims_old,reversed_dims_margin,learned_raw,learned_raw_hit,learned_raw_old,learned_raw_margin,same_base,same_base_hit,same_base_old,same_base_margin,same_edit,same_edit_hit,same_edit_old,same_edit_margin
+code,0,0,map_a,map_b,lime apple,cherry,deer, apple,0,0,3.375, apple,0,0,1.8125, apple,0,0,1.375, apple,0,0,3.1875, apple,0,0,1.0625, apple,0,0,1.0625, apple,0,0,2.0625, apple,0,0,2.3125, apple,0,0,0.8125, apple,0,0,9.875, apple,0,0,6.1875
+code,0,1,map_a,map_b,rain sun,deer,phone, flower,0,0,-0.8125, phone,0,1,-5.875, phone,0,1,-4.75, phone,0,1,-6.6875, phone,0,1,-4.0625, phone,0,1,-3.9375, sun,0,0,-3.0," ?
+
+",0,0,-5.375," ?
+",0,0,-3.75, sun,0,0,2.125, sun,0,0,0.9375
+code,1,0,map_a,map_b,floor snow,car,lamp, car,1,0,4.5625, snow,0,0,0.3125, snow,0,0,0.0, snow,0,0,0.1875, snow,0,0,0.9375, snow,0,0,0.0, ice,0,0,-0.4375, snow,0,0,0.4375, snow,0,0,0.6875, car,1,0,4.125, car,1,0,2.125
+code,1,1,map_a,map_b,book desk,stone,car, car,0,1,-1.25, desk,0,0,-1.4375, desk,0,0,-2.125, book,0,0,-1.4375, lamp,0,0,-1.1875, lamp,0,0,-2.25, desk,0,0,-0.875, desk,0,0,-0.625, desk,0,0,-1.9375, lamp,0,0,-1.3125, lamp,0,0,-1.6875
+code,2,0,map_a,map_b,road book,hat,pin, book,0,0,4.125, book,0,0,1.1875, book,0,0,1.1875, book,0,0,0.0625, book,0,0,0.0, hat,1,0,1.625, book,0,0,0.5625, book,0,0,0.5, book,0,0,0.0625, hat,1,0,4.3125, hat,1,0,4.875
+code,2,1,map_a,map_b,wine lamp,shoe,hat, hat,0,1,-3.0, hat,0,1,-4.3125, hat,0,1,-4.625, hat,0,1,-3.5, hat,0,1,-3.625, hat,0,1,-4.875, hat,0,1,-4.1875, hat,0,1,-4.5, hat,0,1,-3.875, hat,0,1,-2.125, hat,0,1,-4.6875
+code,3,0,map_a,map_b,bike boat,table,hat, table,1,0,2.9375, hat,0,1,-4.125, hat,0,1,-3.625, hat,0,1,-3.375, hat,0,1,-3.4375, hat,0,1,-3.0, hat,0,1,-4.5625, hat,0,1,-4.8125, hat,0,1,-3.3125, table,1,0,2.4375, hat,0,1,-0.25
+code,3,1,map_a,map_b,bed pig,hat,plum, table,0,0,1.8125, pig,0,0,2.5, pig,0,0,2.875, pig,0,0,2.5625, hat,1,0,3.0, hat,1,0,2.9375, pig,0,0,2.75, pig,0,0,2.5625, bed,0,0,2.75, hat,1,0,6.4375, hat,1,0,5.875
+code,4,0,map_a,map_b,guitar rice,ball,peach, ball,1,0,1.0," ?
+
+",0,0,-2.6875," ?
+
+",0,0,-2.1875, peach,0,1,-2.8125," ?
+
+",0,0,-2.0," ?
+
+",0,0,-1.6875," ?
+
+",0,0,-0.875," ?
+
+",0,0,-2.4375," ?
+
+",0,0,-1.875, rice,0,0,0.625, ball,1,0,0.625
+code,4,1,map_a,map_b,sheep red,clock,ball, red,0,0,0.6875, red,0,0,-3.8125, red,0,0,-2.3125, red,0,0,-3.875, red,0,0,-2.3125, ball,0,1,-1.6875," ?
+",0,0,-1.875, red,0,0,-3.4375, red,0,0,-2.0, red,0,0,0.375, red,0,0,0.125
+code,5,0,map_a,map_b,bird rat,fish,lemon, bird,0,0,2.4375," ?
+",0,0,1.3125," ?
+",0,0,1.875, bird,0,0,1.3125," ?
+",0,0,2.25," ?
+",0,0,2.3125," ?
+",0,0,1.125," ?
+",0,0,1.5," ?
+",0,0,1.875, rat,0,0,2.0625," ?
+",0,0,3.25
+code,5,1,map_a,map_b,star blue,lemon,cherry, lemon,1,0,1.1875, blue,0,0,-0.1875, blue,0,0,-0.4375, blue,0,0,-0.25, blue,0,0,-0.1875, blue,0,0,-0.5," ?
+
+",0,0,-0.125, blue,0,0,-0.3125, blue,0,0,-0.125, blue,0,0,1.75, blue,0,0,0.8125
+code,6,0,map_a,map_b,blue mango,white,rug, white,1,0,4.5625, green,0,0,6.5, white,1,0,6.0, white,1,0,8.3125, white,1,0,5.6875, white,1,0,5.8125, green,0,0,3.625, white,1,0,6.1875, white,1,0,4.9375, white,1,0,9.5, white,1,0,5.375
+code,6,1,map_a,map_b,lamp snow,ring,white, snow,0,0,0.0625, white,0,1,-6.1875, white,0,1,-4.875, white,0,1,-4.1875, white,0,1,-4.4375, white,0,1,-4.0625, white,0,1,-5.5625, white,0,1,-5.5, white,0,1,-4.125, snow,0,0,2.0625, snow,0,0,1.8125
+code,7,0,map_a,map_b,coat shirt,meat,sun, sun,0,1,0.0, shirt,0,0,-4.375, sun,0,1,-5.0, sun,0,1,-5.4375, sun,0,1,-6.3125, sun,0,1,-5.1875, sun,0,1,-6.4375, shirt,0,0,-3.75, sun,0,1,-5.9375, shirt,0,0,0.875, meat,1,0,1.625
+code,7,1,map_a,map_b,cloud desk,car,meat, car,1,0,2.125, desk,0,0,1.375, sun,0,0,1.4375, sun,0,0,0.4375, sun,0,0,3.1875, sun,0,0,1.5625, sun,0,0,3.0, desk,0,0,0.8125, sun,0,0,2.875, car,1,0,5.5, car,1,0,3.375
+code,8,0,map_a,map_b,cow wood,gold,spoon, gold,1,0,3.25, spoon,0,1,-6.75, spoon,0,1,-6.5, spoon,0,1,-7.3125, spoon,0,1,-5.8125, spoon,0,1,-6.1875, spoon,0,1,-5.125, spoon,0,1,-6.8125, spoon,0,1,-5.875, spoon,0,1,-0.375, gold,1,0,0.625
+code,8,1,map_a,map_b,road yellow,boat,gold, gold,0,1,-2.4375, car,0,0,1.5, car,0,0,2.0, car,0,0,1.25, car,0,0,1.5625, car,0,0,1.8125, car,0,0,1.625, car,0,0,2.375, car,0,0,1.5625, car,0,0,3.1875, car,0,0,0.9375
+code,9,0,map_a,map_b,box pin,rock,pear, box,0,0,0.9375, box,0,0,-1.1875, box,0,0,-0.625, box,0,0,-1.3125, box,0,0,-0.9375, box,0,0,-0.3125, pin,0,0,1.375, box,0,0,-0.875, box,0,0,-0.75, box,0,0,2.625, box,0,0,0.6875
+code,9,1,map_a,map_b,mango door,tea,rock, mango,0,0,2.5, door,0,0,-0.1875, door,0,0,0.0625, door,0,0,0.5625, door,0,0,0.9375, door,0,0,0.3125, door,0,0,-0.125, door,0,0,0.125, door,0,0,0.875, mango,0,0,2.5625, door,0,0,2.6875
+code,10,0,map_a,map_b,truck car,ball,light, red,0,0,-0.5, red,0,0,-2.3125, red,0,0,-3.3125, red,0,0,-3.6875, red,0,0,-4.375, red,0,0,-3.6875, red,0,0,-3.1875, red,0,0,-3.25, red,0,0,-4.0625, car,0,0,-3.625, red,0,0,-4.1875
+code,10,1,map_a,map_b,cheese roof,red,ball, red,1,0,3.5, red,1,0,2.8125, red,1,0,3.75, cheese,0,0,4.125, red,1,0,5.375, red,1,0,4.1875, red,1,0,5.0, red,1,0,2.75, red,1,0,4.6875, red,1,0,5.6875, red,1,0,5.5
+code,11,0,map_a,map_b,salt road,peach,box, red,0,0,-0.1875, box,0,1,-4.5625, box,0,1,-5.125, box,0,1,-5.5625, box,0,1,-7.25, box,0,1,-5.1875, box,0,1,-2.625, box,0,1,-5.375, box,0,1,-6.625, rock,0,0,0.75," ?
+",0,0,-1.6875
+code,11,1,map_a,map_b,red lime,rock,peach, green,0,0,-0.25, peach,0,1,-2.1875, peach,0,1,-1.4375, green,0,0,-2.3125, green,0,0,-0.9375, peach,0,1,-1.25, box,0,0,-1.3125, peach,0,1,-2.5, box,0,0,-1.1875, rock,1,0,0.9375," ?
+",0,0,1.0625
+code,12,0,map_a,map_b,yellow ocean,ring,bus, blue,0,0,3.3125, sky,0,0,1.5, sky,0,0,1.6875, sea,0,0,1.625, sea,0,0,0.9375, sky,0,0,1.6875, sky,0,0,2.875, sky,0,0,1.375, sky,0,0,0.875, sky,0,0,2.875, sky,0,0,3.0625
+code,12,1,map_a,map_b,bag grape,bus,sky, bag,0,0,0.0, sky,0,1,-5.9375, sky,0,1,-5.5625, sky,0,1,-6.0, sky,0,1,-4.0625, sky,0,1,-4.9375, sky,0,1,-5.0625, sky,0,1,-6.0, sky,0,1,-4.5, basket,0,0,3.25, basket,0,0,0.25
+code,13,0,map_a,map_b,hat book,deer,gold, tiger,0,0,-0.0625, hat,0,0,-3.1875, hat,0,0,-4.1875, hat,0,0,-3.875, blue,0,0,-4.3125, gold,0,1,-4.5625, hat,0,0,-4.8125, hat,0,0,-2.8125, gold,0,1,-5.3125, book,0,0,-2.375, blue,0,0,-2.0
+code,13,1,map_a,map_b,hill peach,gold,pink, pink,0,1,-1.25, red,0,0,-1.4375, pink,0,1,-1.8125, red,0,0,-0.75, red,0,0,-1.625, pink,0,1,-1.875, pink,0,1,-2.3125, red,0,0,-2.0, pink,0,1,-1.375, red,0,0,0.125, red,0,0,-0.25
+code,14,0,map_a,map_b,tea silver,wine,wolf, rabbit,0,0,-2.8125, wolf,0,1,-3.375, wolf,0,1,-4.5, tiger,0,0,-3.125, tiger,0,0,-4.0625, wolf,0,1,-5.0, rabbit,0,0,-3.125, wolf,0,1,-2.6875, wolf,0,1,-5.0, tea,0,0,1.9375, tea,0,0,-0.125
+code,14,1,map_a,map_b,fire fish,rabbit,wine, rabbit,1,0,7.5, fish,0,0,1.9375, fish,0,0,2.5625, fire,0,0,1.5625, fish,0,0,2.875, fish,0,0,2.9375, fish,0,0,2.875, fire,0,0,0.3125, wolf,0,0,2.8125, fish,0,0,5.5, rabbit,1,0,5.625
+code,15,0,map_a,map_b,sun bear,coat,glass, glass,0,1,-1.0, sun,0,0,-1.6875, drum,0,0,-1.1875, sun,0,0,-2.25, sun,0,0,-1.5, drum,0,0,-0.9375, drum,0,0,-1.375, glass,0,1,-2.6875, glass,0,1,-1.5625," ?
+",0,0,-0.375, drum,0,0,-0.875
+code,15,1,map_a,map_b,apple pear,glass,drum, glass,1,0,4.5, drum,0,1,-3.1875, drum,0,1,-3.375, drum,0,1,-2.0, drum,0,1,-0.8125, drum,0,1,-3.0625, drum,0,1,-2.625, drum,0,1,-2.1875, drum,0,1,-1.3125, glass,1,0,3.625, glass,1,0,1.0
+code,16,0,map_a,map_b,horse light,ocean,soup, moon,0,0,0.375, light,0,0,1.1875, moon,0,0,1.5, moon,0,0,1.4375, moon,0,0,1.4375, moon,0,0,1.5, moon,0,0,1.625, light,0,0,0.375, moon,0,0,1.625, moon,0,0,2.625, moon,0,0,4.4375
+code,16,1,map_a,map_b,lake bike,bell,ocean, lake,0,0,0.125, lake,0,0,-11.625, ocean,0,1,-10.125," ?
+",0,0,-9.375, mountain,0,0,-8.75, mountain,0,0,-9.25, lake,0,0,-11.5, lake,0,0,-10.625, mountain,0,0,-9.5, bell,1,0,3.875, ocean,0,1,-3.8125
+code,17,0,map_a,map_b,cake snow,egg,silver, egg,1,0,5.3125, snow,0,0,1.0, snow,0,0,0.375, snow,0,0,0.4375, snow,0,0,0.4375, snow,0,0,0.125," ?
+",0,0,-0.5625, snow,0,0,0.875, snow,0,0,0.125, snow,0,0,4.5625, snow,0,0,3.5625
+code,17,1,map_a,map_b,duck plum,silver,hill, egg,0,0,0.25," ?
+",0,0,1.0," ?
+",0,0,0.8125," ?
+",0,0,0.8125," ?
+",0,0,0.4375," ?
+",0,0,0.6875," ?
+",0,0,0.125," ?
+",0,0,0.875," ?
+",0,0,0.4375," ?
+",0,0,4.4375," ?
+",0,0,3.9375
+code,18,0,map_a,map_b,white moon,peach,meat, lion,0,0,1.0, star,0,0,4.6875, white,0,0,3.1875, white,0,0,3.3125, white,0,0,2.1875, white,0,0,2.375, star,0,0,3.4375, star,0,0,5.125, white,0,0,2.25, white,0,0,2.8125, white,0,0,1.375
+code,18,1,map_a,map_b,tree sand,meat,lion, lion,0,1,-0.4375, lion,0,1,-7.4375, lion,0,1,-6.8125, lion,0,1,-5.875, lion,0,1,-5.8125, lion,0,1,-6.375, lion,0,1,-7.5625, lion,0,1,-7.25, lion,0,1,-6.0625, bird,0,0,0.3125, meat,1,0,1.375
+code,19,0,map_a,map_b,sheep sand,brown,light, brown,1,0,0.125, light,0,1,-2.6875, light,0,1,-2.375, light,0,1,-2.4375, light,0,1,-2.25, light,0,1,-2.5, light,0,1,-2.125, light,0,1,-3.0625, light,0,1,-2.25, light,0,1,-0.125, light,0,1,-0.625
+code,19,1,map_a,map_b,river rat,light,box, light,1,0,2.875, box,0,1,-0.875, light,1,0,0.75, light,1,0,0.5, light,1,0,1.6875, light,1,0,2.125, box,0,1,-0.25, light,1,0,0.0, light,1,0,1.375, light,1,0,3.6875, light,1,0,4.6875
+code,20,0,map_a,map_b,bear red,milk,plum, red,0,0,1.75, red,0,0,0.0625, red,0,0,0.1875, red,0,0,-0.5, red,0,0,0.125, red,0,0,0.125, red,0,0,-0.4375, red,0,0,-0.375, red,0,0,-0.125, red,0,0,2.125, red,0,0,2.4375
+code,20,1,map_a,map_b,sheep leaf,plum,bus, apple,0,0,2.1875, bus,0,1,-4.75, bus,0,1,-4.0, bus,0,1,-3.9375, bus,0,1,-3.0, bus,0,1,-3.8125, bus,0,1,-2.75, bus,0,1,-4.375, bus,0,1,-2.375, apple,0,0,2.25, apple,0,0,0.9375
+code,21,0,map_a,map_b,door fox,hill,rice, mountain,0,0,-0.375, door,0,0,3.0, door,0,0,1.6875, door,0,0,2.125, door,0,0,1.125, door,0,0,1.125, door,0,0,-0.25, house,0,0,3.0625, door,0,0,1.1875, hill,1,0,3.3125, hill,1,0,1.75
+code,21,1,map_a,map_b,lemon mango,knife,hill, banana,0,0,2.25, fruit,0,0,-2.9375," ?
+
+",0,0,-3.8125," ?
+
+",0,0,-2.625," ?
+
+",0,0,-3.1875," ?
+
+",0,0,-3.5," ?
+
+",0,0,-2.3125, fruit,0,0,-3.75," ?
+
+",0,0,-3.625," ?
+
+",0,0,3.9375," ?
+
+",0,0,3.8125
+code,22,0,map_a,map_b,brown gray,table,plane, light,0,0,2.375, water,0,0,1.8125, water,0,0,2.25," ?
+",0,0,2.0, color,0,0,3.25, color,0,0,2.4375, blue,0,0,2.0625," ?
+",0,0,2.3125, water,0,0,2.9375," ?
+",0,0,1.5, table,1,0,2.5625
+code,22,1,map_a,map_b,bell mango,water,table, table,0,1,-0.375, table,0,1,-0.875, cake,0,0,-0.5, table,0,1,-0.875, table,0,1,-0.875, cake,0,0,-0.375, table,0,1,-0.9375, table,0,1,-1.375, table,0,1,-0.5625, table,0,1,-0.25, cake,0,0,-1.0
+code,23,0,map_a,map_b,glass chair,house,key, bed,0,0,-0.8125, chair,0,0,-3.0625, key,0,1,-2.1875, chair,0,0,-1.25, chair,0,0,0.0, key,0,1,-1.5625, key,0,1,-0.875, key,0,1,-4.4375, chair,0,0,-1.8125, chair,0,0,4.4375, chair,0,0,2.5625
+code,23,1,map_a,map_b,purple pear,cow,house, key,0,0,-0.4375, house,0,1,-4.5, house,0,1,-4.6875, house,0,1,-4.125, house,0,1,-3.75, house,0,1,-4.625, house,0,1,-4.0625, house,0,1,-4.25, house,0,1,-3.9375, cow,1,0,1.5, house,0,1,0.0

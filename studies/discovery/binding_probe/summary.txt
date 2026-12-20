@@ -1,0 +1,101 @@
+COGS gen, % across seeds. Columns: clean target, donor, other correct, joint, donor SD
+3000 k 72.55 0.18 72.43 0.18 0.25
+3000 v 72.55 99.3 72.54 71.85 1.02
+3000 v_cross 72.55 98.82 72.22 71.05 1.49
+3000 v_first 72.55 1.01 72.59 1.01 1.88
+3000 v_last 72.55 98.92 72.6 71.53 1.48
+3000 kv 72.55 100.0 72.35 72.35 0.01
+6000 k 93.38 0.03 93.31 0.03 0.07
+6000 v 93.38 99.32 93.35 92.67 1.48
+6000 v_cross 93.38 99.05 94.04 93.09 1.81
+6000 v_first 93.38 0.74 93.42 0.74 1.2
+6000 v_last 93.38 99.08 93.5 92.57 1.76
+6000 kv 93.38 100.0 93.24 93.24 0.0
+city counts: changed/48, unchanged/24, all/24, full changed/48, full unchanged/24, full all/24, mean logit margin
+base 1 23 0 0 12 0 -2.604
+names_full 44 22 18 28 13 1 2.757
+names_attr_k 5 21 0 1 13 0 -1.645
+names_attr_v 1 22 0 0 13 0 -2.547
+names_name_k 45 24 21 30 12 2 2.548
+names_before_k 1 24 0 0 13 0 -2.547
+names_half0 1 22 0 0 12 0 -2.651
+names_half1 5 21 0 2 12 0 -1.62
+values_full 45 22 19 28 12 2 2.646
+values_attr_k 12 23 0 7 12 0 -2.878
+values_attr_v 37 21 13 25 12 2 3.092
+values_name_k 1 24 0 0 13 0 -2.603
+values_before_k 1 24 0 0 13 0 -2.611
+values_half0 1 23 0 0 13 0 -2.574
+values_half1 37 22 13 25 10 1 3.173
+names paired K-V (pp), bootstrap across worlds 8.3 [ 2.1 16.7]
+values paired K-V (pp), bootstrap across worlds -52.1 [-68.8 -35.4]
+compose city cycle hits /108, all /36, novel /36, full novel /36, full cycle /108, reverse /108
+base 6 0 4 - - 3
+full 101 29 34 21 61 5
+name_k 34 0 2 - - 37
+name_v 10 0 3 - - 10
+attr_v 34 0 6 - - 33
+attr_k 10 0 2 - - 15
+compose 84 16 28 19 58 9
+inverted 16 0 5 2 7 19
+early_k_late_v 86 18 29 19 58 9
+late_k_early_v 5 0 2 1 2 4
+late_both 31 0 5 0 21 33
+early K late V minus late K early V (pp), bootstrap over worlds 75.0 [65.7 84.3]
+varied city cycle hits /108, all /36, novel /36, full novel /36, full cycle /108, reverse /108
+base 1 0 1 - - 1
+full 103 31 33 21 71 3
+name_k 35 0 0 - - 38
+name_v 3 0 1 - - 6
+attr_v 30 0 0 - - 33
+attr_k 8 0 2 - - 11
+compose 91 22 30 23 66 8
+inverted 12 0 2 2 7 13
+early_k_late_v 89 20 30 22 65 8
+late_k_early_v 2 0 1 1 1 1
+late_both 29 0 0 0 21 34
+early K late V minus late K early V (pp), bootstrap over worlds 80.6 [73.1 88. ]
+color counts: changed/48, unchanged/24, all/24, full changed/48, full unchanged/24, full all/24, mean logit margin
+base 10 16 0 10 16 0 -1.211
+names_full 27 15 2 28 15 2 1.135
+names_attr_k 13 15 0 13 15 0 -0.516
+names_attr_v 9 15 0 9 14 0 -1.189
+names_name_k 34 15 6 34 15 5 1.038
+names_before_k 9 15 0 8 15 0 -1.044
+names_half0 9 15 0 9 15 0 -1.247
+names_half1 14 15 0 13 15 0 -0.535
+values_full 27 16 4 27 16 4 1.055
+values_attr_k 11 17 0 11 17 0 -1.441
+values_attr_v 18 18 1 17 17 1 1.638
+values_name_k 10 14 0 10 14 0 -1.203
+values_before_k 10 15 0 10 16 0 -1.203
+values_half0 9 15 0 9 15 0 -1.151
+values_half1 20 17 1 19 17 1 1.688
+names paired K-V (pp), bootstrap across worlds 8.3 [-4.2 20.8]
+values paired K-V (pp), bootstrap across worlds -14.6 [-25.   -6.2]
+compose color cycle hits /108, all /36, novel /36, full novel /36, full cycle /108, reverse /108
+base 15 0 6 - - 19
+full 79 14 28 27 76 14
+name_k 34 0 4 - - 36
+name_v 18 0 6 - - 13
+attr_v 34 0 3 - - 38
+attr_k 24 0 6 - - 17
+compose 68 8 20 20 62 21
+inverted 25 0 4 4 23 19
+early_k_late_v 71 10 20 19 64 19
+late_k_early_v 15 0 7 8 15 16
+late_both 33 0 4 3 28 40
+early K late V minus late K early V (pp), bootstrap over worlds 51.9 [41.7 62. ]
+varied color cycle hits /108, all /36, novel /36, full novel /36, full cycle /108, reverse /108
+base 11 0 3 - - 15
+full 80 14 24 25 79 14
+name_k 37 0 5 - - 29
+name_v 16 0 4 - - 16
+attr_v 35 0 2 - - 32
+attr_k 20 0 3 - - 17
+compose 69 9 19 19 69 18
+inverted 23 0 4 3 18 22
+early_k_late_v 68 9 18 18 66 17
+late_k_early_v 14 0 4 3 12 13
+late_both 36 0 2 1 33 31
+early K late V minus late K early V (pp), bootstrap over worlds 50.0 [38.9 61.1]

@@ -1,0 +1,2 @@
+# Resolution check
+Replay extra seeds at each individual batch up to the first gen CE <= 1.0. Use the same 192 gen examples, compare against saved 16-step checkpoints, and add frozen difference coupling to isolate the benefit of rewiring. Compare observed first crossing and normalized gen AUC. No threshold selection, interpolation or learning feedback. A diagnostic on the same trajectories, not an independent replication.

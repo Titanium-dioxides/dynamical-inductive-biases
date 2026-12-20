@@ -1,0 +1,40 @@
+{
+  "torch": "2.15.0+cu132",
+  "numpy": "2.5.5",
+  "ages": [
+    256,
+    1024,
+    4096,
+    12288,
+    24576
+  ],
+  "jobs": [
+    [
+      85101,
+      85104,
+      85107,
+      85110
+    ],
+    [
+      85102,
+      85105,
+      85108,
+      85111
+    ],
+    [
+      85103,
+      85106,
+      85109,
+      85112
+    ]
+  ],
+  "hashes": {
+    "train.py": "f8a2757216023d68cd89ada7b689ac3d1c5a041555cce8e5e764bbad7b967d67",
+    "model.py": "e5fe7b440e5873b6fd1596918e3c1a925aaef4b372371c593df5d21bccefd06a",
+    "stories.py": "59f34ed88acc8dfc98442a1bc2ae4c4a9835c366b6d440ebd961ad9b2ef144ec",
+    "readout.py": "03f46bffa85f45480239a7c390eaf77acfc7dcd02a0494d0a2a8b1944a4adb9b",
+    "launch.py": "52f8093fa303f4742b4d87bbfc789fc460bd89a7f70097ce9cc975ec9b3ec478",
+    "protocol.md": "d42f7de4189e0dfc30a45db2b2098a1cd7c430476fcfe6bcf6e3d7fb6578c517",
+    "check.py": "0e5736ae66f8b82c00513b0f7bc756c0242c4a75b3c2a4edb9d65c0d247a477c"
+  }
+}

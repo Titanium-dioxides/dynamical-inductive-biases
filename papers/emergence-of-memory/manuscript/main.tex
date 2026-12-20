@@ -1,0 +1,106 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,left=1.04in,right=1.04in,top=0.98in,bottom=1in,headheight=14pt,headsep=16pt]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{162D43}
+\definecolor{sea}{HTML}{00675F}
+\definecolor{quiet}{HTML}{506073}
+\hypersetup{pdftitle={On the Emergence of Memory},pdfauthor={Zehe Zhang},
+colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{quiet}On the Emergence of Memory}
+\fancyhead[R]{\small\sffamily\color{quiet}Zehe Zhang}
+\fancyfoot[L]{\footnotesize\sffamily\color{quiet}Working paper \enspace / \enspace 20 December 2026}
+\fancyfoot[R]{\sffamily\color{sea}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.2pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\renewcommand{\arraystretch}{1.14}
+\raggedbottom
+\newcommand{\secx}[1]{\section[#1]{\sffamily\color{ink}#1}}
+\newcommand{\subx}[1]{\subsection[#1]{\sffamily\color{sea}#1}}
+\newcommand{\lead}[1]{\textbf{\color{sea}#1}\enspace}
+\newcommand{\note}[1]{{\small\color{quiet}#1\par}}
+\newcommand{\figcap}[2]{\par{\small\lead{Figure #1.}#2\par}}
+\newcommand{\tabcap}[2]{\par{\small\lead{Table #1.}#2\par}}
+\newcommand{\pp}{\textnormal{ pp}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\arm}[1]{\textsf{#1}}
+\begin{document}
+\thispagestyle{empty}
+{\sffamily\footnotesize\bfseries\color{sea}DYNAMICAL INDUCTIVE BIASES \hfill WORKING PAPER \quad 20 DEC 2026\par}
+\vspace{4pt}
+{\color{sea}\hrule height 1pt}
+\vspace{12pt}
+{\fontsize{26}{30}\selectfont\bfseries\color{ink}On the Emergence of Memory\par}
+\vspace{3pt}
+{\large Zehe Zhang}\quad Jilin University\quad
+\href{mailto:zhzhang9924@mails.jlu.edu.cn}{\texttt{zhzhang9924@mails.jlu.edu.cn}}
+\vspace{5pt}
+
+{\small\lead{Abstract}
+What can a language model learn to remember when every sentence disappears after it is read? We study a Transformer whose only persistent state consists of local traces of feed-forward activity. These traces modulate later activations. Training determines how each layer mixes three fixed decay rates. We vary how reliably activity persists across training batches while leaving story order unchanged. Across the first six of twelve planned seeds, the mean weight on the slowest trace reaches 83.2\% with continuous histories and 8.6\% with resets at every boundary. In the prespecified 5\% reset condition, retaining history improves held-out next-location accuracy by 13.3 percentage points on average. Yet after 32 interfering sentences, reversing the order of two pairs of facts changes only 37 of 6,912 top predictions. Only three paired queries are correct under both histories. We derive a bound showing why slow averaging can preserve content while suppressing the order of nearby events. The results distinguish learning to exploit continuity from reliably tracking which fact is current.\par}
+\secx{Introduction}
+Two people exchange cities. A model may remember both cities, recognize both people, and still send each person to the wrong place. This distinction matters whenever a new fact revises an old one. A history can help predict the next word even if it no longer determines who lives where.
+
+Imagine two trees with the same genetic starting point. For one, the soil supplies nutrients uniformly. For the other, a root that recently drew nutrients from a patch finds that patch temporarily easier to use again. No rule specifies the final shape of the roots. The difference lies in how growth changes the conditions for subsequent growth. What would the corresponding intervention be in a neural network?
+
+Self-attention offers a precedent for this design question. It makes content-dependent matching and aggregation available at every position, leaving their uses to learning \cite{attention,bias}. A sufficiently expressive feed-forward network could approximate a prescribed operation over bounded inputs \cite{hornik}. Expressibility alone tells us little about how much experience it would take to discover that operation.
+
+We investigate a temporal bias. Recent participation can change how strongly a channel contributes when related input activates it again. The bias supplies a state transition. Which experiences influence future predictions, and whether the network can revise an association, remain empirical questions. We use \emph{emergence} to mean the acquisition of a function without a dedicated training target for that function. We make no claim of an abrupt transition with scale \cite{mirage}.
+
+Our experiment changes the reliability of history while preserving the sequence of training examples. We combine two diagnostic interventions. Clearing the state tests whether history helps. Reordering a fixed set of events tests whether the decision follows the latest assignment. The gap between these measurements identifies a failure that ordinary next-token accuracy can conceal.
+\clearpage
+
+\secx{Memory as a condition on computation}
+A knot can record a quantity. A collection of knotted cords can also make it possible to cross-check accounts. Paired records at the Inka storage site of Inkawasi illustrate how a recording convention can support a more elaborate operation \cite{quipu}. The demands of accounting help organize a record, and the record in turn changes what can be checked.
+
+There are related observations in human learning. Reinstating prior experience during learning is associated with later inference about overlapping events \cite{brain}. Conversely, changing a goal can affect which event features are preferentially retained \cite{goals}. These observations motivate a bidirectional hypothesis. A task shapes what information is retained, and what is retained constrains the computations available later. This paper tests a restricted part of the hypothesis by intervening on continuity and measuring later predictions. It does not test human mechanisms or multi-step inference.
+
+\subx{Which part of memory does the designer supply?}
+Neural Turing machines expose addressable storage \cite{ntm}. Recurrent Memory Transformers carry dedicated tokens between segments \cite{rmt}. Fast weights and differentiable plasticity integrate recent experience into subsequent computation \cite{fast,plastic}. MEGA combines moving averages with gated attention \cite{mega}. In a complementary line of work, continuous latent reasoning reuses hidden representations to extend a computation \cite{coconut}. These approaches differ both in the information that persists and in how a later computation can access it.
+
+We build on our earlier study of local activity traces \cite{prior}, which changed the schedule of topic returns. Here we hold sentence order fixed, vary the availability of cross-batch state, and follow the evolution of the mixture of time scales. We introduce a matched-order test in which even the multiset of sentences is identical across histories. The runs reported here are newly trained. The earlier report supplies the starting architecture and a separate name-swap diagnostic.
+
+\subx{What counts as evidence?}
+Recent work separates structural context from content recovery in exponential traces \cite{ema} and analyzes the write, retention and retrieval stages in linear attention \cite{linear}. Entity tracking and binding experiments ask whether an attribute can be recovered for the right entity \cite{tracking,bind}. Yoon and Lim test paired histories with different assignments using retained contextualized keys and values \cite{carrykv}. Our model discards token-level keys and values at every sentence boundary.
+
+We therefore ask three questions in sequence. Does reliable continuity change the time scales that training selects? Does retaining a particular history improve prediction under fixed parameters? When the same events occur in different orders, does the model recover the latest assignment in both cases? Each test adds a constraint. In particular, a model that always copies the last city can pass some history-use tests without solving the assignment problem.
+\clearpage
+
+\secx{Local activity traces}
+\subx{What persists between sentences}
+Let $a_{tji}$ denote the pre-modulation feed-forward activation of channel $i$ at token $j$ of sentence $t$, suppressing the layer index. Group the $H=768$ channels into adjacent pairs. Each pair has a signed preference
+\[
+c_{tji}=\tanh(a_{tj,2i}-a_{tj,2i+1}),\qquad 0\le i<H/2.
+\]
+After the sentence, concatenate a mean preference and a local cross-position product into a vector $q_t=[u_t,e_t]\in[-1,1]^H$,
+\[
+u_{ti}=\frac{1}{T}\sum_{j=1}^T c_{tji},
+\qquad e_{ti}=\frac{1}{T-1}\sum_{j=1}^{T-1} c_{tj,i-1}c_{t,j+1,i}.
+\]
+The pair index wraps around a fixed ring. The network can learn what a channel represents, while its neighbors are fixed by construction. Three traces per layer update after the sentence,
+\begin{equation}
+z_t^{(k)}=\rho_k z_{t-1}^{(k)}+(1-\rho_k)q_t,
+\quad \rho_k\in\{0.15,0.65,0.94\}.
+\end{equation}
+Only earlier sentences are available to the gain on sentence $t$. Let $[U,E]=\sum_k w_k z_{t-1}^{(k)}$ be the layer's mixture. The modulated pair is
+\begin{align}
+g_{tji}&=0.175\,(U_i+c_{tj,i-1}E_i),\\
+\widetilde a_{tj,2i}&=(1+g_{tji})a_{tj,2i},\qquad
+\widetilde a_{tj,2i+1}=(1-g_{tji})a_{tj,2i+1}.
+\end{align}
+The gain multiplier lies between 0.65 and 1.35. A silent channel remains silent. A frequently active channel need not be reinforced on every input. The sign of the local interaction matters. A complete sentence contributes to the next write only after its predictions have been made.
+
+\subx{What changes during training}
+Each of six layers has three scores $b$ with $w=\mathrm{softmax}(b)$, initially uniform. Decay rates stay fixed. We freeze the scores for 16,384 updates. A layer becomes eligible for an update when its projected off-diagonal activation covariance has cosine similarity above 0.90 for four consecutive comparisons between 2,048-step windows. Eligibility is recomputed each window. This statistic measures local stability. Semantic specialization would require separate evidence.
+
+Let $m$ be an exponential average of the window-mean gradient of $b$ with new weight 0.25. Eligible layers take a step $-0.04\,m/\max(\|m\|_2,10^{-12})$, clipping scores to $[-2,2]$. The fixed control keeps equal weights. The 18 adaptive scores are a small parameter cost. The persistent state costs $6\times3\times768=13{,}824$ FP32 values, or 54 KiB per stream, excluding training buffers.
+\clearpage
+\input{study}
+\input{findings}
+\input{discussion}
+\input{references}
+\end{document}

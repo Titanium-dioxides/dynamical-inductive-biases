@@ -1,0 +1,6 @@
+task,n,direct,base,raw,relation,learned,raw15,shuffled,reversed_dims,learned_raw,same_base,same_edit,old,eligible,conditional,conditional_raw,conditional_shuffled,both,pairs,same_preserved,clean_answer_absent,base_gap_pp,base_low,base_high,raw_gap_pp,raw_low,raw_high,raw15_gap_pp,raw15_low,raw15_high,shuffled_gap_pp,shuffled_low,shuffled_high,learned_raw_gap_pp,learned_raw_low,learned_raw_high,reversed_dims_gap_pp,reversed_dims_low,reversed_dims_high
+step2,48,28,1,23,15,18,19,10,0,18,34,22,41,25,12,14,7,1,24,20,28,35.4,22.9,47.9,-10.4,-20.8,0.0,-2.1,-14.6,10.4,16.7,8.3,27.1,0.0,-6.2,6.2,37.5,27.1,47.9
+middle,48,19,1,17,5,21,21,8,2,20,26,26,47,18,13,11,5,5,24,19,48,41.7,27.1,56.2,8.3,0.0,18.8,0.0,-12.5,10.4,27.1,12.5,41.7,2.1,0.0,6.2,39.6,25.0,54.2
+rank,48,29,9,26,14,27,23,5,15,26,22,24,21,12,6,7,1,8,24,12,23,37.5,25.0,50.0,2.1,-4.2,10.4,8.3,-2.1,18.8,45.8,29.2,62.5,2.1,0.0,6.2,25.0,10.4,39.6
+equalmin,48,26,8,13,10,18,20,3,8,18,25,21,25,16,7,4,1,3,24,9,48,20.8,6.2,35.4,10.4,0.0,22.9,-4.2,-14.6,6.2,31.2,14.6,47.9,0.0,-6.2,6.2,20.8,4.2,37.5
+equalmax,48,35,1,9,4,13,20,2,3,14,27,17,30,18,7,5,0,4,24,12,48,25.0,12.5,39.6,8.3,-4.2,20.8,-14.6,-29.2,-2.1,22.9,8.3,37.5,-2.1,-8.3,4.2,20.8,8.3,35.4

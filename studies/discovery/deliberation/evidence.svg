@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="680" viewBox="0 0 1040 680"><rect width="1040" height="680" fill="#f8fafc"/><g font-family="Microsoft YaHei, sans-serif">
+<text x="44" y="46" font-size="26" fill="#20364d" text-anchor="start">冻结 Qwen3-4B 后，何时值得继续计算？</text>
+<text x="44" y="78" font-size="15" fill="#657c92" text-anchor="start">左图按预测收益分组，右图在另一批新题上检验提前作答。两图使用不同的题目和预算。</text>
+<text x="44" y="133" font-size="19" fill="#20364d" text-anchor="start">371 题  /  继续至 384 的收益</text>
+<text x="535" y="133" font-size="19" fill="#20364d" text-anchor="start">183 道新题  /  准确率与实际思考量</text>
+<path d="M74 461 L480 461" stroke="#d9e2e9" stroke-width="1"/>
+<text x="66" y="465" font-size="13" fill="#657c92" text-anchor="end">0</text>
+<path d="M74 415.5 L480 415.5" stroke="#d9e2e9" stroke-width="1"/>
+<text x="66" y="419.5" font-size="13" fill="#657c92" text-anchor="end">10</text>
+<path d="M74 370.0 L480 370.0" stroke="#d9e2e9" stroke-width="1"/>
+<text x="66" y="374.0" font-size="13" fill="#657c92" text-anchor="end">20</text>
+<path d="M74 324.5 L480 324.5" stroke="#d9e2e9" stroke-width="1"/>
+<text x="66" y="328.5" font-size="13" fill="#657c92" text-anchor="end">30</text>
+<path d="M74 279.0 L480 279.0" stroke="#d9e2e9" stroke-width="1"/>
+<text x="66" y="283.0" font-size="13" fill="#657c92" text-anchor="end">40</text>
+<path d="M74 233.5 L480 233.5" stroke="#d9e2e9" stroke-width="1"/>
+<text x="66" y="237.5" font-size="13" fill="#657c92" text-anchor="end">50</text>
+<path d="M74 188.0 L480 188.0" stroke="#d9e2e9" stroke-width="1"/>
+<text x="66" y="192.0" font-size="13" fill="#657c92" text-anchor="end">60</text>
+<text x="66" y="168" font-size="14" fill="#657c92" text-anchor="start">净增加的正确率（百分点）</text>
+<path d="M118 461 L118 372.93548387096774" stroke="#3d69a4" stroke-width="50"/>
+<text x="118" y="362.93548387096774" font-size="15" fill="#3d69a4" text-anchor="middle">+19.4</text>
+<text x="118" y="488" font-size="14" fill="#20364d" text-anchor="middle">最低</text>
+<path d="M215 461 L215 343.5806451612903" stroke="#3d69a4" stroke-width="50"/>
+<text x="215" y="333.5806451612903" font-size="15" fill="#3d69a4" text-anchor="middle">+25.8</text>
+<text x="215" y="488" font-size="14" fill="#20364d" text-anchor="middle">较低</text>
+<path d="M312 461 L312 270.19354838709677" stroke="#007865" stroke-width="50"/>
+<text x="312" y="260.19354838709677" font-size="15" fill="#007865" text-anchor="middle">+41.9</text>
+<text x="312" y="488" font-size="14" fill="#20364d" text-anchor="middle">较高</text>
+<path d="M409 461 L409 218.66304347826085" stroke="#007865" stroke-width="50"/>
+<text x="409" y="208.66304347826085" font-size="15" fill="#007865" text-anchor="middle">+53.3</text>
+<text x="409" y="488" font-size="14" fill="#20364d" text-anchor="middle">最高</text>
+<text x="270" y="523" font-size="15" fill="#20364d" text-anchor="middle">第 128 步隐藏状态预测的收益</text>
+<path d="M574 461.0 L982 461.0" stroke="#d9e2e9" stroke-width="1"/>
+<text x="563" y="466.0" font-size="13" fill="#657c92" text-anchor="end">75%</text>
+<path d="M574 405.99999999999994 L982 405.99999999999994" stroke="#d9e2e9" stroke-width="1"/>
+<text x="563" y="410.99999999999994" font-size="13" fill="#657c92" text-anchor="end">80%</text>
+<path d="M574 351.0 L982 351.0" stroke="#d9e2e9" stroke-width="1"/>
+<text x="563" y="356.0" font-size="13" fill="#657c92" text-anchor="end">85%</text>
+<path d="M574 296.0 L982 296.0" stroke="#d9e2e9" stroke-width="1"/>
+<text x="563" y="301.0" font-size="13" fill="#657c92" text-anchor="end">90%</text>
+<path d="M574 241.00000000000006 L982 241.00000000000006" stroke="#d9e2e9" stroke-width="1"/>
+<text x="563" y="246.00000000000006" font-size="13" fill="#657c92" text-anchor="end">95%</text>
+<path d="M574 186.0 L982 186.0" stroke="#d9e2e9" stroke-width="1"/>
+<text x="563" y="191.0" font-size="13" fill="#657c92" text-anchor="end">100%</text>
+<text x="573.0" y="488" font-size="14" fill="#657c92" text-anchor="middle">350</text>
+<text x="673.0" y="488" font-size="14" fill="#657c92" text-anchor="middle">400</text>
+<text x="773.0" y="488" font-size="14" fill="#657c92" text-anchor="middle">450</text>
+<text x="873.0" y="488" font-size="14" fill="#657c92" text-anchor="middle">500</text>
+<text x="973.0" y="488" font-size="14" fill="#657c92" text-anchor="middle">550</text>
+<text x="772" y="523" font-size="15" fill="#20364d" text-anchor="middle">平均思考词元（不含试答后缀）</text>
+<circle cx="615.568306010929" cy="426.43715846994536" r="5" fill="#657c92"/>
+<text x="606.568306010929" y="445.43715846994536" font-size="13" fill="#20364d" text-anchor="start">上限 384</text>
+<path d="M615.568306010929 426.43715846994536 L795.360655737705 306.2185792349727" stroke="#657c92" stroke-width="2"/>
+<circle cx="795.360655737705" cy="306.2185792349727" r="5" fill="#657c92"/>
+<text x="786.360655737705" y="325.2185792349727" font-size="13" fill="#20364d" text-anchor="end">上限 512</text>
+<path d="M795.360655737705 306.2185792349727 L934.6174863387978 216.0546448087432" stroke="#657c92" stroke-width="2"/>
+<circle cx="934.6174863387978" cy="216.0546448087432" r="5" fill="#657c92"/>
+<text x="925.6174863387978" y="235.0546448087432" font-size="13" fill="#20364d" text-anchor="end">上限 640</text>
+<circle cx="705.1420765027323" cy="240.09836065573776" r="6" fill="#007865"/>
+<text x="699.1420765027323" y="229.09836065573776" font-size="14" fill="#007865" text-anchor="end">第 256 步试答</text>
+<circle cx="794.6939890710382" cy="216.0546448087432" r="6" fill="#007865"/>
+<text x="791.6939890710382" y="201.0546448087432" font-size="14" fill="#007865" text-anchor="start">第 384 步试答</text>
+<path d="M44 556 L992 556" stroke="#d9e2e9" stroke-width="1"/>
+<text x="44" y="591" font-size="17" fill="#20364d" text-anchor="start">第 384 步试答策略在新题上提前停止 80 题，和上限 640 的基线均答对 178/183。</text>
+<text x="44" y="628" font-size="15" fill="#657c92" text-anchor="start">阈值取自先前题目。该结果限于四选一的受限读出，未测实际延迟。</text>
+</g></svg>

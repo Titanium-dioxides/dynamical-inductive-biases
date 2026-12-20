@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640">
+<rect width="100%" height="100%" fill="#f9fbfc"/>
+<g font-family="Microsoft YaHei, sans-serif" fill="#23374c">
+<text x="38" y="38" text-anchor="start" fill="#23374c" font-size="21">泛化损失相对标准 Transformer 的变化</text>
+<text x="38" y="65" text-anchor="start" fill="#23374c" font-size="14">8 个配对种子的均值，负值代表改善</text>
+<polyline points="94.0,315.0 852.4,315.0" stroke="#dce5ec" stroke-width="1" fill="none"/>
+<text x="80" y="320.0" text-anchor="end" fill="#23374c" font-size="14">-0.04</text>
+<polyline points="94.0,257.5 852.4,257.5" stroke="#dce5ec" stroke-width="1" fill="none"/>
+<text x="80" y="262.5" text-anchor="end" fill="#23374c" font-size="14">-0.02</text>
+<polyline points="94.0,200.0 852.4,200.0" stroke="#61778b" stroke-width="1" fill="none"/>
+<text x="80" y="205.0" text-anchor="end" fill="#23374c" font-size="14">0.00</text>
+<polyline points="94.0,142.5 852.4,142.5" stroke="#dce5ec" stroke-width="1" fill="none"/>
+<text x="80" y="147.5" text-anchor="end" fill="#23374c" font-size="14">0.02</text>
+<polyline points="94.0,85.0 852.4,85.0" stroke="#dce5ec" stroke-width="1" fill="none"/>
+<text x="80" y="89.99999999999999" text-anchor="end" fill="#23374c" font-size="14">0.04</text>
+<polyline points="475.0,39.0 497.0,39.0" stroke="#b46125" stroke-width="3" fill="none"/>
+<text x="507" y="44" text-anchor="start" fill="#23374c" font-size="14">始终增强</text>
+<polyline points="94.0,200.0 157.2,100.5 220.4,175.7 283.6,216.5 346.8,227.7 410.0,226.6 473.2,216.2 536.4,269.1 599.6,247.1 662.8,232.3 726.0,260.2 789.2,274.7 852.4,261.9" stroke="#b46125" stroke-width="3" fill="none"/>
+<polyline points="605.0,39.0 627.0,39.0" stroke="#536db0" stroke-width="3" fill="none"/>
+<text x="637" y="44" text-anchor="start" fill="#23374c" font-size="14">延迟增强</text>
+<polyline points="94.0,200.0 157.2,200.0 220.4,200.0 283.6,200.0 346.8,200.0 410.0,192.0 473.2,197.1 536.4,231.1 599.6,224.2 662.8,198.5 726.0,223.4 789.2,246.8 852.4,237.9" stroke="#536db0" stroke-width="3" fill="none"/>
+<polyline points="735.0,39.0 757.0,39.0" stroke="#058170" stroke-width="3" fill="none"/>
+<text x="767" y="44" text-anchor="start" fill="#23374c" font-size="14">自适应增强</text>
+<polyline points="94.0,200.0 157.2,200.0 220.4,200.1 283.6,199.3 346.8,198.3 410.0,197.8 473.2,194.2 536.4,226.4 599.6,208.7 662.8,200.0 726.0,225.8 789.2,229.3 852.4,206.8" stroke="#058170" stroke-width="3" fill="none"/>
+<text x="38" y="382" text-anchor="start" fill="#23374c" font-size="21">自适应组中开启差异增强的矩阵占比</text>
+<polyline points="94.0,565.0 852.4,565.0" stroke="#dce5ec" stroke-width="1" fill="none"/>
+<text x="80" y="570" text-anchor="end" fill="#23374c" font-size="14">0%</text>
+<polyline points="94.0,527.5 852.4,527.5" stroke="#dce5ec" stroke-width="1" fill="none"/>
+<text x="80" y="532.5" text-anchor="end" fill="#23374c" font-size="14">25%</text>
+<polyline points="94.0,490.0 852.4,490.0" stroke="#dce5ec" stroke-width="1" fill="none"/>
+<text x="80" y="495.0" text-anchor="end" fill="#23374c" font-size="14">50%</text>
+<polyline points="94.0,452.5 852.4,452.5" stroke="#dce5ec" stroke-width="1" fill="none"/>
+<text x="80" y="457.5" text-anchor="end" fill="#23374c" font-size="14">75%</text>
+<polyline points="94.0,415.0 852.4,415.0" stroke="#dce5ec" stroke-width="1" fill="none"/>
+<text x="80" y="420" text-anchor="end" fill="#23374c" font-size="14">100%</text>
+<polyline points="590.0,377.0 612.0,377.0" stroke="#058170" stroke-width="3" fill="none"/>
+<text x="622" y="382" text-anchor="start" fill="#23374c" font-size="14">注意力</text>
+<polyline points="94.0,565.0 125.6,565.0 125.6,565.0 157.2,565.0 157.2,565.0 157.2,536.1 188.8,536.1 188.8,536.1 188.8,536.9 220.4,536.9 220.4,536.9 220.4,528.3 252.0,528.3 252.0,528.3 252.0,522.0 283.6,522.0 283.6,522.0 283.6,520.5 315.2,520.5 315.2,520.5 315.2,515.8 346.8,515.8 346.8,515.8 346.8,492.3 378.4,492.3 378.4,492.3 378.4,474.4 410.0,474.4 410.0,474.4 410.0,455.6 441.6,455.6 441.6,455.6 441.6,440.0 473.2,440.0 473.2,440.0 473.2,439.2 504.8,439.2 504.8,439.2 504.8,434.5 536.4,434.5 536.4,434.5 536.4,426.7 568.0,426.7 568.0,426.7 568.0,433.0 599.6,433.0 599.6,433.0 599.6,427.5 631.2,427.5 631.2,427.5 631.2,429.8 662.8,429.8 662.8,429.8 662.8,427.5 694.4,427.5 694.4,427.5 694.4,426.7 726.0,426.7 726.0,426.7 726.0,425.9 757.6,425.9 757.6,425.9 757.6,427.5 789.2,427.5 789.2,427.5 789.2,425.2 820.8,425.2 820.8,425.2 820.8,424.4 852.4,424.4" stroke="#058170" stroke-width="3" fill="none"/>
+<polyline points="720.0,377.0 742.0,377.0" stroke="#536db0" stroke-width="3" fill="none"/>
+<text x="752" y="382" text-anchor="start" fill="#23374c" font-size="14">前馈网络</text>
+<polyline points="94.0,565.0 125.6,565.0 125.6,565.0 157.2,565.0 157.2,565.0 157.2,558.0 188.8,558.0 188.8,558.0 188.8,543.9 220.4,543.9 220.4,543.9 220.4,532.2 252.0,532.2 252.0,532.2 252.0,539.2 283.6,539.2 283.6,539.2 283.6,536.9 315.2,536.9 315.2,536.9 315.2,536.9 346.8,536.9 346.8,536.9 346.8,513.4 378.4,513.4 378.4,513.4 378.4,459.5 410.0,459.5 410.0,459.5 410.0,436.1 441.6,436.1 441.6,436.1 441.6,422.0 473.2,422.0 473.2,422.0 473.2,417.3 504.8,417.3 504.8,417.3 504.8,419.7 536.4,419.7 536.4,419.7 536.4,415.0 568.0,415.0 568.0,415.0 568.0,415.0 599.6,415.0 599.6,415.0 599.6,417.3 631.2,417.3 631.2,417.3 631.2,415.0 662.8,415.0 662.8,415.0 662.8,415.0 694.4,415.0 694.4,415.0 694.4,417.3 726.0,417.3 726.0,417.3 726.0,415.0 757.6,415.0 757.6,415.0 757.6,415.0 789.2,415.0 789.2,415.0 789.2,415.0 820.8,415.0 820.8,415.0 820.8,415.0 852.4,415.0" stroke="#536db0" stroke-width="3" fill="none"/>
+<text x="94.0" y="338" text-anchor="middle" fill="#23374c" font-size="14">0</text>
+<text x="94.0" y="590" text-anchor="middle" fill="#23374c" font-size="14">0</text>
+<text x="220.4" y="338" text-anchor="middle" fill="#23374c" font-size="14">32</text>
+<text x="220.4" y="590" text-anchor="middle" fill="#23374c" font-size="14">32</text>
+<text x="346.8" y="338" text-anchor="middle" fill="#23374c" font-size="14">64</text>
+<text x="346.8" y="590" text-anchor="middle" fill="#23374c" font-size="14">64</text>
+<text x="473.20000000000005" y="338" text-anchor="middle" fill="#23374c" font-size="14">96</text>
+<text x="473.20000000000005" y="590" text-anchor="middle" fill="#23374c" font-size="14">96</text>
+<text x="599.6" y="338" text-anchor="middle" fill="#23374c" font-size="14">128</text>
+<text x="599.6" y="590" text-anchor="middle" fill="#23374c" font-size="14">128</text>
+<text x="726.0" y="338" text-anchor="middle" fill="#23374c" font-size="14">160</text>
+<text x="726.0" y="590" text-anchor="middle" fill="#23374c" font-size="14">160</text>
+<text x="852.4000000000001" y="338" text-anchor="middle" fill="#23374c" font-size="14">192</text>
+<text x="852.4000000000001" y="590" text-anchor="middle" fill="#23374c" font-size="14">192</text>
+<text x="450" y="620" text-anchor="middle" fill="#23374c" font-size="14">已完成训练步数</text>
+</g></svg>

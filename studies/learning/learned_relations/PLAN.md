@@ -1,0 +1,7 @@
+# Protocol before fitting
+COGS short sentences as in adaptive_transformer, shared dev/gen draws RNG 791734, 192 each. Seeds 7901..7908. Per seed identical weights, batch order, 192 steps x 16, no dropout, lr .0025, AdamW (.9,.98), wd .01, clip 1. Matrix norms preserved before decay. Each arm has same Transformer. No dev/gen feedback.
+1. plain AdamW
+2. prior always mode, mutual best paired contrast -.60, refresh 8
+3. learned signed graph from zero, every 8 completed batches compute four candidate kernels of the previous mean gradient cosine (positive and negative halves, exponents 1 and 8). One signed weight per channel per kernel, plus per-matrix coefficients, updated online on next training loss via one-step hypergradient. Symmetric, diagonal zero, spectral radius <= .90. Adam meta lr .06 for matrix and .015 for channel offsets, betas (.8,.95). No task, time or validation inputs. No extra Transformer forward or backward.
+4. shuffled history control, same learning procedure but permute the history channels independently per matrix and refresh.
+Random arm order within seed. Primary paired gen CE normalized AUC (0:16:192) learned vs prior fixed version, then vs plain, shuffled. Report seed-paired t intervals, final teacher-forced CE, token/exact, training cost, signs and magnitude over time. Secondary sample efficiency: first observed gen CE <=1, measure each step in 81..144, also at original grid, log resolution. Report if any first observation lies outside or at boundary. Do not use threshold to stop training. Mechanism analysis is exploratory.
