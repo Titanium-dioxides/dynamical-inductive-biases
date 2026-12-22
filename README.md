@@ -9,6 +9,12 @@ This series studies small changes to how neural networks reuse computation. We t
 
 ## On the Emergence of Memory
 
+**[Token-level inertia · December 2026 interim report (中文)](studies/memory/token-inertia/)** · [Per-seed results](studies/memory/token-inertia/data/behavior.csv) · [Analysis](studies/memory/token-inertia/analyze.py)
+
+In a separate four-task study, M1 reaches 45.90% first-token accuracy on GINC after 8,192 additional updates. Both seeds concentrate slow-channel sensitivity in layer 4. Shuffling older records while fixing the last 16 has little effect on predictions.
+
+### Earlier study with sentence-level traces
+
 [English draft and LaTeX](papers/emergence-of-memory/) · [中文工作稿](papers/emergence-of-memory/DRAFT.zh.md) · [数学推导](papers/emergence-of-memory/MATH.zh.md) · [Model](experiments/ordered-memory/model.py) · [Per-seed data](papers/emergence-of-memory/manuscript/data/ordered.csv)
 
 A frozen Transformer reads a synthetic story one sentence at a time. It discards the text and attention cache after every sentence. Three exponentially decaying traces of local activity and co-activity modulate paired feed-forward channels on the next sentence. Six layers learn 18 scale-mixing logits during training. Each stream carries 13,824 floating-point values at inference.

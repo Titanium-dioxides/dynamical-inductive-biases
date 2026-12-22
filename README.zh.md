@@ -9,6 +9,12 @@
 
 ## 第一篇工作论文 · On the Emergence of Memory
 
+**[逐词元惯性实验报告 · 2026 年 12 月](studies/memory/token-inertia/)** · [逐种子结果](studies/memory/token-inertia/data/behavior.csv) · [分析脚本](studies/memory/token-inertia/analyze.py)
+
+四任务实验中，M1 续训 8,192 步后在 GINC 上的首词准确率达到 45.90%。两个种子的慢通道效应都集中在第 4 层。固定最近 16 条记录后，打乱更早记录的顺序对预测影响很小。
+
+### 早期句级痕迹实验
+
 [英文 PDF](papers/emergence-of-memory/On-the-Emergence-of-Memory.pdf) · [中文稿](papers/emergence-of-memory/DRAFT.zh.md) · [数学描述](papers/emergence-of-memory/MATH.zh.md) · [实验协议](experiments/ordered-memory/PROTOCOL.md) · [逐种子结果](papers/emergence-of-memory/manuscript/data/ordered.csv)
 
 模型读完一句合成故事就丢弃明文和注意力缓存。前馈层留下局部活动与协作关系的痕迹。读到下一句时，这些痕迹调整成对通道的相对增益。训练只用下一词预测损失。测试时冻结全部参数，痕迹继续变化。
