@@ -5,6 +5,8 @@
 
 [Research memo · Activity-dependent inertia, memory, and parallel training (中文, 22 Dec 2026)](docs/memos/2026-12-22-adi.md)
 
+**[Experiment report · Full-context reasoning and memory with ADI (中文, 23 Dec 2026)](studies/memory/adi-j1-2026-12-23/)** · [Data](studies/memory/adi-j1-2026-12-23/data/) · [Verification](studies/memory/adi-j1-2026-12-23/verify.py)
+
 **What should one computation change about the next?** Imagine two trees with the same genes. In one patch of soil, roots that have just taken up nutrients find more nearby on their next visit. Which paths will the trees develop, and how will those paths shape what they can learn?
 
 This series studies small changes to how neural networks reuse computation. We test gradient sharing during learning, the persistence of local activity during inference, and sparse geometric transformations for counting and addressing.
