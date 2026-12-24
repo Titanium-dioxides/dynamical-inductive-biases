@@ -1,0 +1,36 @@
+name: Publish ADI preprint v1.0
+on:
+  push:
+    tags: ['v1.0']
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: github.repository == 'Titanium-dioxides/dynamical-inductive-biases' && github.ref == 'refs/tags/v1.0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read the public tag and verify release assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init -q
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git fetch --depth=1 --no-tags origin "$GITHUB_REF"
+          test "$(git rev-parse 'FETCH_HEAD^{commit}')" = "$GITHUB_SHA"
+          git checkout FETCH_HEAD -- papers/emergence-of-memory/preprint-v1.0
+          cd papers/emergence-of-memory/preprint-v1.0
+          sha256sum --check SHA256SUMS
+      - name: Attach the two PDFs, source packages, data and citation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: papers/emergence-of-memory/preprint-v1.0
+        run: |
+          gh release create v1.0 --verify-tag --repo "$GITHUB_REPOSITORY" \
+            --title "Activity-Dependent Inertia · Preprint v1.0" \
+            --notes-file RELEASE.md \
+            ADI-v1.0-en.pdf ADI-v1.0-zh.pdf \
+            ADI-v1.0-en-source.zip ADI-v1.0-zh-source.zip \
+            ADI-v1.0-evidence.zip citation.bib SHA256SUMS

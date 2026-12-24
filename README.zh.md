@@ -11,7 +11,13 @@
 
 这个系列研究的问题是，**一次计算，应该怎样改变下一次计算发生的条件？**
 
-## 第一篇工作论文 · On the Emergence of Memory
+## 活动依赖惯性：一种促进记忆涌现的动力学归纳偏置
+
+*Activity-Dependent Inertia: A Dynamical Inductive Bias for the Emergence of Memory*
+
+**[预印本 v1.0](https://github.com/Titanium-dioxides/dynamical-inductive-biases/releases/tag/v1.0)** · [中文 PDF](papers/emergence-of-memory/preprint-v1.0/ADI-v1.0-zh.pdf) · [英文 PDF](papers/emergence-of-memory/preprint-v1.0/ADI-v1.0-en.pdf) · [实验报告](papers/emergence-of-memory/preprint-v1.0/REPORT.zh.md) · [数据与复核](papers/emergence-of-memory/preprint-v1.0/) · [引用](papers/emergence-of-memory/preprint-v1.0/citation.bib)
+
+惯性是先验，记忆是涌现。两个标量模型共同答对 11,013 对预留规则题，其中 9,924 对呈现不同的调用路径。将目标提醒提前后，共同答对的只剩 11 对。预印本同时报告了单值回忆、双键选择和视觉跟踪中的能力边界。
 
 **[逐词元惯性实验报告 · 2026 年 12 月](studies/memory/token-inertia/)** · [逐种子结果](studies/memory/token-inertia/data/behavior.csv) · [分析脚本](studies/memory/token-inertia/analyze.py)
 

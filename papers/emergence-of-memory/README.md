@@ -1,7 +1,12 @@
-# On the Emergence of Memory
+# Activity-Dependent Inertia: A Dynamical Inductive Bias for the Emergence of Memory
 
-**Zehe Zhang · Jilin University**  
-Working paper · 20 December 2026 · interim six-seed analysis
+**Zehe Zhang · Jilin University**
+
+**[Preprint v1.0](https://github.com/Titanium-dioxides/dynamical-inductive-biases/releases/tag/v1.0)** · [English PDF](preprint-v1.0/ADI-v1.0-en.pdf) · [中文 PDF](preprint-v1.0/ADI-v1.0-zh.pdf) · [Data and verification](preprint-v1.0/) · [BibTeX](preprint-v1.0/citation.bib)
+
+[中文实验报告](preprint-v1.0/REPORT.zh.md) · 24 December 2026 · Not peer reviewed
+
+## Earlier working paper · 20 December 2026 · interim six-seed analysis
 
 [Read the PDF](On-the-Emergence-of-Memory.pdf) · [中文工作稿](DRAFT.zh.md) · [数学说明](MATH.zh.md) · [LaTeX](manuscript/main.tex) · [Figures and data](manuscript/) · [Training code](../../experiments/ordered-memory/)
 

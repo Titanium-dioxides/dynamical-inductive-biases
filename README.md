@@ -1,7 +1,7 @@
 # Dynamical Inductive Biases for Self-Organization in Neural Networks
 
 **Zehe Zhang · Jilin University**  
-[中文介绍](README.zh.md) · [Working paper](papers/emergence-of-memory/On-the-Emergence-of-Memory.pdf) · [Reproduction guide](REPRODUCE.md) · [Study index](studies/README.md)
+[中文介绍](README.zh.md) · [Preprint](papers/emergence-of-memory/preprint-v1.0/ADI-v1.0-en.pdf) · [Reproduction guide](REPRODUCE.md) · [Study index](studies/README.md)
 
 [Research memo · Activity-dependent inertia, memory, and parallel training (中文, 22 Dec 2026)](docs/memos/2026-12-22-adi.md)
 
@@ -11,7 +11,11 @@
 
 This series studies small changes to how neural networks reuse computation. We test gradient sharing during learning, the persistence of local activity during inference, and sparse geometric transformations for counting and addressing.
 
-## On the Emergence of Memory
+## Activity-Dependent Inertia: A Dynamical Inductive Bias for the Emergence of Memory
+
+**[Preprint v1.0](https://github.com/Titanium-dioxides/dynamical-inductive-biases/releases/tag/v1.0)** · [English PDF](papers/emergence-of-memory/preprint-v1.0/ADI-v1.0-en.pdf) · [中文 PDF](papers/emergence-of-memory/preprint-v1.0/ADI-v1.0-zh.pdf) · [Data and verification](papers/emergence-of-memory/preprint-v1.0/) · [BibTeX](papers/emergence-of-memory/preprint-v1.0/citation.bib)
+
+The same local rule supports different ways of using history. Two scalar models relied on different routes in 9,924 of 11,013 jointly solved rule pairs. Moving the target reminder earlier left only 11 jointly solved pairs. The preprint reports both results and the limits of two-key recall.
 
 **[Token-level inertia · December 2026 interim report (中文)](studies/memory/token-inertia/)** · [Per-seed results](studies/memory/token-inertia/data/behavior.csv) · [Analysis](studies/memory/token-inertia/analyze.py)
 

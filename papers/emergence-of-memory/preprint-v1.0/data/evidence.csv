@@ -1,0 +1,107 @@
+panel,arm,seed,metric,value,denominator,unit
+GINC BOS,N4,97301,empty_gain,0.919832,,nats
+GINC BOS,N4,97301,empty_KV,0.891857,,nats
+GINC BOS,N4,97301,empty_trace,0.051913,,nats
+GINC BOS,N4,97301,empty_V,0.84665,,nats
+GINC BOS,Const65,97301,empty_gain,0.927872,,nats
+GINC BOS,Const65,97301,empty_KV,0.927124,,nats
+GINC BOS,Const65,97301,empty_trace,0.058049,,nats
+GINC BOS,Const65,97301,empty_V,0.917239,,nats
+GINC BOS,N4,97302,empty_gain,0.953873,,nats
+GINC BOS,N4,97302,empty_KV,0.938441,,nats
+GINC BOS,N4,97302,empty_trace,0.002003,,nats
+GINC BOS,N4,97302,empty_V,0.926987,,nats
+GINC BOS,Const65,97302,empty_gain,0.914858,,nats
+GINC BOS,Const65,97302,empty_KV,0.909748,,nats
+GINC BOS,Const65,97302,empty_trace,0.067788,,nats
+GINC BOS,Const65,97302,empty_V,0.895137,,nats
+GINC BOS,N4,97303,empty_gain,0.891932,,nats
+GINC BOS,N4,97303,empty_KV,0.875317,,nats
+GINC BOS,N4,97303,empty_trace,-0.029628,,nats
+GINC BOS,N4,97303,empty_V,0.849281,,nats
+GINC BOS,Const65,97303,empty_gain,0.915636,,nats
+GINC BOS,Const65,97303,empty_KV,0.915305,,nats
+GINC BOS,Const65,97303,empty_trace,0.028327,,nats
+GINC BOS,Const65,97303,empty_V,0.908054,,nats
+GINC BOS,N4,97301+97302,empty_gain,0.936852,,nats
+GINC BOS,N4,97301+97302,empty_KV,0.915149,,nats
+GINC BOS,N4,97301+97302,empty_V,0.886818,,nats
+GINC BOS,N4,97301+97302,empty_trace,0.026958,,nats
+GINC FFN,N4,97301,damage_gap_later,0.459,,nats
+GINC FFN,N4,97301,restore_gap_later,1.104,,nats
+GINC FFN,N4,97302,damage_gap_later,1.44,,nats
+GINC FFN,N4,97302,restore_gap_later,1.666,,nats
+GINC FFN,Const65,97301,damage_gap_later,-3.333,,nats
+GINC FFN,Const65,97301,restore_gap_later,-3.37,,nats
+GINC FFN,Const65,97302,damage_gap_later,-3.465,,nats
+GINC FFN,Const65,97302,restore_gap_later,-3.498,,nats
+GINC FFN,N4,97303,damage_gap_later,-0.458,,nats
+GINC FFN,N4,97303,restore_gap_later,0.939,,nats
+GINC FFN,Const65,97303,damage_gap_later,-3.254,,nats
+GINC FFN,Const65,97303,restore_gap_later,-3.3,,nats
+J2-M,S,98511,native,1998,2720,pairs
+J2-M,S,98511,readQ,1998,2720,pairs
+J2-M,S,98511,readFFN,1978,2720,pairs
+J2-M,S,98511,readMean,1972,2720,pairs
+J2-M,S,98511,readMeanLock,1985,2720,pairs
+J2-M swap,S,98511,targetReminder,1784,1998,pairs
+J2-M swap,S,98511,target_kv,1982,1998,pairs
+J2-M swap,S,98511,targetSwapQ,0,1998,pairs
+J2-M swap,S,98511,targetSwapF,0,1998,pairs
+J2-M,S,98512,native,1971,2720,pairs
+J2-M,S,98512,readQ,36,2720,pairs
+J2-M,S,98512,readFFN,1965,2720,pairs
+J2-M,S,98512,readMean,27,2720,pairs
+J2-M,S,98512,readMeanLock,1959,2720,pairs
+J2-M swap,S,98512,targetReminder,0,1971,pairs
+J2-M swap,S,98512,target_kv,0,1971,pairs
+J2-M swap,S,98512,targetSwapQ,1937,1971,pairs
+J2-M swap,S,98512,targetSwapF,0,1971,pairs
+J2-M,S,98513,native,3,2720,pairs
+J2-M,S,98513,readQ,3,2720,pairs
+J2-M,S,98513,readFFN,3,2720,pairs
+J2-M,S,98513,readMean,3,2720,pairs
+J2-M,S,98513,readMeanLock,1,2720,pairs
+J2-M swap,S,98513,targetReminder,0,3,pairs
+J2-M swap,S,98513,target_kv,3,3,pairs
+J2-M swap,S,98513,targetSwapQ,0,3,pairs
+J2-M swap,S,98513,targetSwapF,0,3,pairs
+J2-M shared,S,98511+98512,common,1506,2720,pairs
+J2-M shared,S,98511+98512,complementary,1363,1506,pairs
+J2-M 49152,S,98511,targetSwapQ,30,141,pairs
+J2-M 65536,S,98511,targetSwapQ,0,141,pairs
+J2-M 49152,S,98511,targetReminder,0,141,pairs
+J2-M 65536,S,98511,targetReminder,126,141,pairs
+J2-M EH,Off,98511,stable_correct8,0,2720,pairs
+J2-M EH,Off,98512,stable_correct8,6,2720,pairs
+J2-M EH,Off,98513,stable_correct8,2,2720,pairs
+J2-M HH,S,98511,stable_correct8,115,2720,pairs
+J2-M HH,S,98512,stable_correct8,4,2720,pairs
+J2-M HH,S,98513,stable_correct8,0,2720,pairs
+J2-M EH,U2,98511,stable_correct8,2,2720,pairs
+J2-M EH,U2,98512,stable_correct8,35,2720,pairs
+J2-M EH,U2,98513,stable_correct8,4,2720,pairs
+J2-M EH,S,98511,update_correct6,2421,2448,pairs
+J2-M EH,S,98511,update_joint,1543,2448,pairs
+J2-M EH,S,98512,update_correct6,2,2448,pairs
+J2-M EH,S,98512,update_joint,1,2448,pairs
+J2-M EH,S,98513,update_correct6,1,2448,pairs
+J2-M EH,S,98513,update_joint,0,2448,pairs
+J2-M result,S,98511,net_ADI,0.004,,percentage points
+J2-M result,S,98511,net_ADI_lo,-0.022,,percentage points
+J2-M result,S,98511,net_ADI_hi,0.031,,percentage points
+J2-M result,S,98512,net_ADI,-0.009,,percentage points
+J2-M result,S,98512,net_ADI_lo,-0.058,,percentage points
+J2-M result,S,98512,net_ADI_hi,0.036,,percentage points
+J2-M result,S,98513,net_ADI,0.033,,percentage points
+J2-M result,S,98513,net_ADI_lo,-0.013,,percentage points
+J2-M result,S,98513,net_ADI_hi,0.08,,percentage points
+J2-Joint,Off,98511,chain,1727,16384,stories
+J2-Joint,S,98511,chain,1545,16384,stories
+J2-Joint,U2,98511,chain,1750,16384,stories
+J2-Joint,Off,98512,chain,2337,16384,stories
+J2-Joint,S,98512,chain,9504,16384,stories
+J2-Joint,U2,98512,chain,1504,16384,stories
+J2-Joint,Off,98513,chain,4579,16384,stories
+J2-Joint,S,98513,chain,1762,16384,stories
+J2-Joint,U2,98513,chain,1717,16384,stories
