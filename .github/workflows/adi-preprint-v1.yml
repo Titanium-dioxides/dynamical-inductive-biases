@@ -1,14 +1,15 @@
 name: Publish ADI preprint v1.0
 on:
   push:
-    tags: ['v1.0']
+    branches: ['main']
+    paths: ['.github/workflows/adi-preprint-v1.yml']
 
 permissions:
   contents: write
 
 jobs:
   publish:
-    if: github.repository == 'Titanium-dioxides/dynamical-inductive-biases' && github.ref == 'refs/tags/v1.0'
+    if: github.repository == 'Titanium-dioxides/dynamical-inductive-biases' && github.event.before == 'de7dbb3d8208fc805d3660348ab424e47647d2a9'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -18,9 +19,9 @@ jobs:
           set -euo pipefail
           git init -q
           git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
-          git fetch --depth=1 --no-tags origin "$GITHUB_REF"
-          test "$(git rev-parse 'FETCH_HEAD^{commit}')" = "$GITHUB_SHA"
-          git checkout FETCH_HEAD -- papers/emergence-of-memory/preprint-v1.0
+          git fetch --depth=1 --no-tags origin "refs/tags/v1.0"
+          test "$(git rev-parse 'FETCH_HEAD^{commit}')" = "de7dbb3d8208fc805d3660348ab424e47647d2a9"
+          git checkout --detach FETCH_HEAD
           cd papers/emergence-of-memory/preprint-v1.0
           sha256sum --check SHA256SUMS
       - name: Attach the two PDFs, source packages, data and citation
