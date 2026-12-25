@@ -2,9 +2,11 @@
 
 **Zehe Zhang · Jilin University**
 
-**[Preprint v1.0](https://github.com/Titanium-dioxides/dynamical-inductive-biases/releases/tag/v1.0)** · [English PDF](preprint-v1.0/ADI-v1.0-en.pdf) · [中文 PDF](preprint-v1.0/ADI-v1.0-zh.pdf) · [Data and verification](preprint-v1.0/) · [BibTeX](preprint-v1.0/citation.bib)
+**[Preprint v1.1](https://github.com/Titanium-dioxides/dynamical-inductive-biases/releases/tag/v1.1)** · [Read the paper](preprint-v1.1/ADI-v1.1-en.pdf) · [LaTeX](preprint-v1.1/ADI-v1.1-en-source.zip) · [Version notes](preprint-v1.1/) · [BibTeX](preprint-v1.1/citation.bib)
 
-[中文实验报告](preprint-v1.0/REPORT.zh.md) · 24 December 2026 · Not peer reviewed
+The architecture provides persistence. Learning gives it a function. After extended training, three of twelve ADI runs learned selective two-key retrieval. Matched clock comparisons and visual interventions trace how earlier activity shapes later decisions.
+
+[Previous release v1.0](https://github.com/Titanium-dioxides/dynamical-inductive-biases/releases/tag/v1.0) · [中文全文 v1.0](preprint-v1.0/ADI-v1.0-zh.pdf) · [v1.0 data and verification](preprint-v1.0/)
 
 ## Earlier working paper · 20 December 2026 · interim six-seed analysis
 

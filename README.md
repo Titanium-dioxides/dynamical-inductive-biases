@@ -1,7 +1,7 @@
 # Dynamical Inductive Biases for Self-Organization in Neural Networks
 
 **Zehe Zhang · Jilin University**  
-[中文介绍](README.zh.md) · [Preprint](papers/emergence-of-memory/preprint-v1.0/ADI-v1.0-en.pdf) · [Reproduction guide](REPRODUCE.md) · [Study index](studies/README.md)
+[中文介绍](README.zh.md) · [Preprint v1.1](papers/emergence-of-memory/preprint-v1.1/ADI-v1.1-en.pdf) · [Reproduction guide](REPRODUCE.md) · [Study index](studies/README.md)
 
 [Research memo · Activity-dependent inertia, memory, and parallel training (中文, 22 Dec 2026)](docs/memos/2026-12-22-adi.md)
 
@@ -13,9 +13,11 @@ This series studies small changes to how neural networks reuse computation. We t
 
 ## Activity-Dependent Inertia: A Dynamical Inductive Bias for the Emergence of Memory
 
-**[Preprint v1.0](https://github.com/Titanium-dioxides/dynamical-inductive-biases/releases/tag/v1.0)** · [English PDF](papers/emergence-of-memory/preprint-v1.0/ADI-v1.0-en.pdf) · [中文 PDF](papers/emergence-of-memory/preprint-v1.0/ADI-v1.0-zh.pdf) · [Data and verification](papers/emergence-of-memory/preprint-v1.0/) · [BibTeX](papers/emergence-of-memory/preprint-v1.0/citation.bib)
+**[Preprint v1.1](https://github.com/Titanium-dioxides/dynamical-inductive-biases/releases/tag/v1.1)** · [Read the paper](papers/emergence-of-memory/preprint-v1.1/ADI-v1.1-en.pdf) · [LaTeX](papers/emergence-of-memory/preprint-v1.1/ADI-v1.1-en-source.zip) · [Version notes](papers/emergence-of-memory/preprint-v1.1/) · [BibTeX](papers/emergence-of-memory/preprint-v1.1/citation.bib)
 
-The same local rule supports different ways of using history. Two scalar models relied on different routes in 9,924 of 11,013 jointly solved rule pairs. Moving the target reminder earlier left only 11 jointly solved pairs. The preprint reports both results and the limits of two-key recall.
+The architecture provides persistence. Learning gives it a function. After extended training, three of twelve ADI runs learned selective two-key retrieval. Matched clock comparisons and visual interventions trace how earlier activity shapes later decisions.
+
+[Previous release v1.0](https://github.com/Titanium-dioxides/dynamical-inductive-biases/releases/tag/v1.0) · [中文全文 v1.0](papers/emergence-of-memory/preprint-v1.0/ADI-v1.0-zh.pdf) · [v1.0 data and verification](papers/emergence-of-memory/preprint-v1.0/)
 
 **[Token-level inertia · December 2026 interim report (中文)](studies/memory/token-inertia/)** · [Per-seed results](studies/memory/token-inertia/data/behavior.csv) · [Analysis](studies/memory/token-inertia/analyze.py)
 

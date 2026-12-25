@@ -15,9 +15,11 @@
 
 *Activity-Dependent Inertia: A Dynamical Inductive Bias for the Emergence of Memory*
 
-**[预印本 v1.0](https://github.com/Titanium-dioxides/dynamical-inductive-biases/releases/tag/v1.0)** · [中文 PDF](papers/emergence-of-memory/preprint-v1.0/ADI-v1.0-zh.pdf) · [英文 PDF](papers/emergence-of-memory/preprint-v1.0/ADI-v1.0-en.pdf) · [实验报告](papers/emergence-of-memory/preprint-v1.0/REPORT.zh.md) · [数据与复核](papers/emergence-of-memory/preprint-v1.0/) · [引用](papers/emergence-of-memory/preprint-v1.0/citation.bib)
+**[预印本 v1.1](https://github.com/Titanium-dioxides/dynamical-inductive-biases/releases/tag/v1.1)** · [英文全文](papers/emergence-of-memory/preprint-v1.1/ADI-v1.1-en.pdf) · [中文摘要与更新说明](papers/emergence-of-memory/preprint-v1.1/) · [LaTeX 源码](papers/emergence-of-memory/preprint-v1.1/ADI-v1.1-en-source.zip) · [引用](papers/emergence-of-memory/preprint-v1.1/citation.bib)
 
-惯性是先验，记忆是涌现。两个标量模型共同答对 11,013 对预留规则题，其中 9,924 对呈现不同的调用路径。将目标提醒提前后，共同答对的只剩 11 对。预印本同时报告了单值回忆、双键选择和视觉跟踪中的能力边界。
+架构赋予状态以持续性，学习赋予这种持续性以功能。延长训练后，12 次 ADI 训练中有 3 次实现了选择性双键检索。本版进一步通过时钟对照与视觉追踪干预，研究记忆如何参与后续计算。
+
+[上一版 v1.0](https://github.com/Titanium-dioxides/dynamical-inductive-biases/releases/tag/v1.0) · [中文全文 v1.0](papers/emergence-of-memory/preprint-v1.0/ADI-v1.0-zh.pdf) · [v1.0 数据与复核](papers/emergence-of-memory/preprint-v1.0/)
 
 **[逐词元惯性实验报告 · 2026 年 12 月](studies/memory/token-inertia/)** · [逐种子结果](studies/memory/token-inertia/data/behavior.csv) · [分析脚本](studies/memory/token-inertia/analyze.py)
 
